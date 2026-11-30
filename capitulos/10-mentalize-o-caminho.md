@@ -26,7 +26,7 @@ Ainda na Fórmula 3, ele começava a se concentrar para a corrida na noite anter
 
 Anos depois, já na Fórmula 1, Senna disse várias vezes que nem sentia estar pilotando. A mente entrava num transe, no automático, apenas executando o que ele já tinha construído em pensamento.
 
-O episódio mais famoso foi a classificação do Grande Prêmio de Mônaco de 1988, quando ele fez a pole com mais de um segundo e meio de vantagem sobre o segundo colocado. Depois, Senna contou o que sentiu naquela volta: **"De repente, percebi que já não estava pilotando o carro conscientemente. Eu o pilotava por uma espécie de instinto, só que estava em outra dimensão. Era como se estivesse num túnel."**
+O episódio mais famoso foi a classificação do Grande Prêmio de Mônaco de 1988, quando ele fez a pole com quase um segundo e meio de vantagem sobre o companheiro de equipe, Alain Prost. Depois, Senna contou o que sentiu naquela volta: **"De repente, percebi que já não estava pilotando o carro conscientemente. Eu o pilotava por uma espécie de instinto, só que estava em outra dimensão. Era como se estivesse num túnel."**
 
 ## A noite anterior
 
