@@ -30,3 +30,15 @@
 - A quarta-feira e o pezinho baixado na garagem de casa fecham o arco da visualização da volta, que antes era só uma linha ("faço o caminho inverso").
 - **Para checar:** o Gabriel sabe que vai aparecer no livro? Se preferir, uso só "um colega".
 - Troquei "beeline (gps)" por "o GPS" para não citar marca; se quiser manter o nome do app, é só dizer.
+
+## Fechado em 30/11/2026
+- ✅ **Taniguchi (item 1):** primeira citação fica só com o nome do livro (*Livro dos Jovens*), sem capítulo.
+- ✅ **Rush (item 2):** confirmado James Hunt, em Mônaco. Texto mantém "no filme".
+- ✅ **Senna (item 4):** entrou a fala sobre a classificação de Mônaco 1988 ("já não estava pilotando o carro conscientemente… como se estivesse num túnel"). Tradução do editor a partir da fala em inglês, amplamente citada.
+- ✅ **Gabriel:** sabe e confirmou pessoalmente. Nome mantido.
+- ✅ **GPS:** mantido sem marca.
+- ✅ **Semáforos:** a faixa azul da Av. dos Bandeirantes tem 17 semáforos, mas só 5 paradas (abrem em sequência); a Praça Masaharu Taniguchi é a sexta, a última. Coerente com o Cap. 2 ("cinco semáforos com parada obrigatória").
+- ✅ **Pedágio:** terceiro pedágio é o de Caieiras (antes estava Cajamar).
+- ✅ **Abertura:** "Este é um dos capítulos que mais vivo nesta história."
+- ✅ **Lição para levar:** aprovada.
+- ✅ **Fechamento:** aviso de rascunho removido; capítulo sem pendências.

@@ -1,16 +1,12 @@
 # Capítulo 10: Mentalize o caminho, pilote com a mente
 
-> Rascunho 0.1 do editor, feito a partir da Resenha 03. As frases são do Tiago sempre que possível; o trabalho aqui foi de ordem, ritmo e revisão. Trechos entre colchetes são lacunas para o Tiago preencher.
-
----
-
-Este é um dos capítulos mais longos desta história. Talvez porque ele não tenha propriamente um fim: eu continuo vivendo cada linha dele sempre que subo na moto e acelero, para onde quer que seja.
+Este é um dos capítulos que mais vivo nesta história. Talvez porque ele não tenha propriamente um fim: eu continuo vivendo cada linha dele sempre que subo na moto e acelero, para onde quer que seja.
 
 É também o capítulo em que mais busco inspiração na vida das pessoas que admiro e nas lições que elas compartilharam.
 
 ## Como está a mente, assim será o destino
 
-O mestre Masaharu Taniguchi ensina, no *Livro dos Jovens* [Tiago: capítulo], que **"como sua mente está, é como será o seu destino"**.
+O mestre Masaharu Taniguchi ensina, no *Livro dos Jovens*, que **"como sua mente está, é como será o seu destino"**.
 
 Isso faz muito sentido, principalmente para quem acredita na proteção divina, aquela que vem de dentro de nós. Com a mente calma e em harmonia, o caminho se abre. Mas, se a mente estiver obscura, tomada por sentimentos ruins, é preciso muito cuidado. O estado mental tem o poder de atrair vibrações da mesma natureza. Pensamentos bons atraem coisas boas. Pensamentos ruins atraem coisas ruins. Quando tomamos consciência disso, fica mais fácil prever como serão as nossas próprias ações.
 
@@ -29,6 +25,8 @@ Outro piloto que dominava essa arte era ninguém menos que Ayrton Senna. Na biog
 Ainda na Fórmula 3, ele começava a se concentrar para a corrida na noite anterior. Percorria o traçado do autódromo na mente, inúmeras vezes. Visualizava cada volta inteira. Corrigia mentalmente suas dificuldades e potencializava suas qualidades. Quando chegava a hora da largada, ele só trazia para a realidade o que já existia dentro dele.
 
 Anos depois, já na Fórmula 1, Senna disse várias vezes que nem sentia estar pilotando. A mente entrava num transe, no automático, apenas executando o que ele já tinha construído em pensamento.
+
+O episódio mais famoso foi a classificação do Grande Prêmio de Mônaco de 1988, quando ele fez a pole com mais de um segundo e meio de vantagem sobre o segundo colocado. Depois, Senna contou o que sentiu naquela volta: **"De repente, percebi que já não estava pilotando o carro conscientemente. Eu o pilotava por uma espécie de instinto, só que estava em outra dimensão. Era como se estivesse num túnel."**
 
 ## A noite anterior
 
@@ -52,11 +50,11 @@ Passo a ponte do Rio Piracicaba. O Graal 125. Santa Bárbara d'Oeste. Americana.
 
 Hortolândia. Campinas. Segundo pedágio, em Itupeva.
 
-Hopi Hari. A Serra do Japi. O Graal 56. Terceiro pedágio, em Cajamar.
+Hopi Hari. A Serra do Japi. O Graal 56. Terceiro pedágio, em Caieiras.
 
 Reta final, passando pelo Rodoanel, até a entrada da Marginal, já no corredor. Sentido Pinheiros, pela pista local. O Cebolão. A raia da USP. O Jóquei, pelo corredor da esquerda. Entro na Avenida dos Bandeirantes.
 
-Faixa azul, 50 km/h. Quatro semáforos. O Aeroporto de Congonhas. A entrada do Jabaquara.
+Faixa azul, 50 km/h. Dezessete semáforos, mas só cinco paradas, porque eles abrem em sequência. O Aeroporto de Congonhas. A entrada do Jabaquara.
 
 O último semáforo fica na Praça Masaharu Taniguchi. Que coincidência.
 
