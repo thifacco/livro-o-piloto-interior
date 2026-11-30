@@ -29,7 +29,7 @@ Um ano, 15.000 km entre a Rodovia dos Bandeirantes e a Marginal Pinheiros, sempr
 10. **Mentalize o caminho, pilote com a mente.** ✅ *pronto em capitulos/10-mentalize-o-caminho.md (Resenha 03, revisado em 30/11/2026)*. Taniguchi, James Hunt (Rush) e Senna; a noite anterior; os 3 minutos de olhos fechados percorrendo todo o trajeto até a Praça Masaharu Taniguchi.
 11. **Foco: a arte de estar só aqui.** Atenção plena aplicada à pilotagem.
 12. **Resiliência: os dias ruins.** Chuva, cansaço, quase-acidentes, e voltar no dia seguinte.
-13. **A máquina é do tamanho do piloto.** ✍️ *rascunho 0.1 em capitulos/13-a-maquina-e-do-tamanho-do-piloto.md (Resenha 04)*. Absorve "Pilotagem segura como filosofia". Do cavalo à máquina, atravessar o caos vs produzir o caos, três conversas no posto, o broche 100%.
+13. **A máquina é do tamanho do piloto.** ✅ *pronto em capitulos/13-a-maquina-e-do-tamanho-do-piloto.md (Resenha 04, revisado em 30/11/2026)*. Absorve "Pilotagem segura como filosofia". Do cavalo à máquina, atravessar o caos vs produzir o caos, três conversas no posto, o broche 100%.
 
 ### Parte IV · O Piloto Interior (a transformação)
 14. **15.000 km depois.** Quem chegou ao fim do ano não é quem começou.

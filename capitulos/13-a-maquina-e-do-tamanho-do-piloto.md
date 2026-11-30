@@ -1,9 +1,5 @@
 # Capítulo 13: A máquina é do tamanho do piloto
 
-> Rascunho 0.1 do editor, feito a partir da Resenha 04. As frases são do Tiago sempre que possível. A seção "Do cavalo à máquina" foi expandida a pedido dele. Trechos entre colchetes são lacunas para o Tiago preencher.
-
----
-
 Este é outro capítulo que nasceu na minha cabeça muito antes de chegar ao papel. Pensei nesse nome observando o que as pessoas, motociclistas ou não, comentam sobre as motos de alta cilindrada.
 
 Eu chamo a motocicleta de *máquina*, seja qual for a potência do motor. É uma questão de respeito por um objeto que admiro tanto.
@@ -22,7 +18,7 @@ E vou além. A moto carrega uma herança mais antiga do que qualquer fábrica.
 
 Por milhares de anos, o ser humano atravessou o mundo montado num cavalo. Foi no lombo dele que fomos mais longe, mais rápido, mais livres. O cavaleiro e o animal aprendiam a ser um só: o peso do corpo indicava a curva, a mão firme pedia calma, o olhar escolhia o caminho antes do passo.
 
-Quando o motor substituiu o animal, a linguagem não mudou. Ainda medimos a força das máquinas em *cavalos*. Ainda dizemos que *montamos* na moto. Ainda passamos a perna por cima dela, como quem sobe numa sela. Não por acaso, uma das primeiras motocicletas da história, construída por Gottlieb Daimler em 1885, se chamava *Reitwagen*: em alemão, algo como "veículo de montar".
+Quando o motor substituiu o animal, a linguagem não mudou. Ainda medimos a força das máquinas em *cavalos*. Ainda dizemos que *montamos* na moto. Ainda passamos a perna por cima dela, como quem sobe numa sela. Não por acaso, uma das primeiras motocicletas da história, construída por Gottlieb Daimler e Wilhelm Maybach em 1885, se chamava *Reitwagen*: em alemão, algo como "veículo de montar".
 
 Talvez seja por isso que a moto mexe tanto com a gente. Ela desperta algo que está guardado no inconsciente coletivo, uma memória ancestral de liberdade e de parceria. O cavalo virou máquina, mas a relação continua a mesma: quem monta precisa conhecer a montaria, respeitar a sua força e conduzi-la com o corpo e com a mente.
 
@@ -90,7 +86,7 @@ O motociclista pilota com a mente. A máquina potente, feita para alta velocidad
 
 O verdadeiro *big rider* tem consciência do perigo, sabe medir o risco e também sabe se divertir com segurança.
 
-Tenho orgulho de dizer que sou um deles.
+Tenho orgulho de dizer que procuro ser um deles, todos os dias.
 
 ---
 

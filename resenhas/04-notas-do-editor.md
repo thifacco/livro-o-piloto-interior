@@ -16,3 +16,10 @@ Virou o **Capítulo 13** e absorve o antigo "Pilotagem segura como filosofia", q
 3. ✅ *Decidido em 25/11: mantida.* **"Essa porra aqui":** mantive a fala do motociclista da Fat Boy porque é autêntica e dá força à cena. Se preferir um livro sem palavrão, troco por "É ser 100% isso aqui".
 4. ✅ *Decidido em 25/11: texto do capítulo mantido sem a expressão.* **"Olhando acima do guidão":** tirei, porque não ficou claro o sentido. O que você quis dizer?
 5. ✅ *Decidido em 25/11: mantida.* **Reitwagen:** a informação é conhecida (Daimler e Maybach, 1885), mas vale você confirmar se gosta de citar.
+
+## Fechado em 30/11/2026
+6. ✅ **Fecho:** "Tenho orgulho de dizer que procuro ser um deles, todos os dias." (evita repetir "um deles, com orgulho" da seção 100%).
+7. ✅ **"Big rider":** mantido em inglês, em itálico.
+8. ✅ **Reitwagen:** creditada a Gottlieb Daimler e Wilhelm Maybach.
+9. ✅ **Lição para levar:** aprovada.
+10. ✅ **Fechamento:** aviso de rascunho removido; capítulo sem pendências.
