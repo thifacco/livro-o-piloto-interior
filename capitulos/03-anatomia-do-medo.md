@@ -1,9 +1,5 @@
 # Capítulo 3: Anatomia do medo
 
-> Rascunho 0.1 do editor, feito a partir da Resenha 05. As frases são do Tiago sempre que possível; o trabalho aqui foi de ordem, ritmo e revisão. Trechos entre colchetes são lacunas para o Tiago preencher.
-
----
-
 Foi na porta da escola da minha filha, esperando o sinal da saída.
 
 O pai de uma coleguinha dela puxou conversa, e em algum momento veio a pergunta de sempre: onde eu trabalhava. Respondi que em São Paulo. E que ia de moto, duas vezes por semana.
@@ -66,7 +62,7 @@ Se insisto nesse cuidado com as redes, é para provocar a sua atenção. Para qu
 
 Só que a sua mente subconsciente está sendo moldada o tempo todo pelo que você pensa, acredita e vive repetidamente. E esse pensamento se forma com o que você assiste e ouve, prestando atenção ou não. O vídeo de acidente que passou rápido no feed também ficou.
 
-As redes viraram um lugar com cada vez mais iscas e menos conteúdo. Por isso, caro leitor, eu te convido a fazer a curadoria do que você deixa entrar. Escolha quem você segue como escolhe a sua faixa na estrada.
+As redes viraram um lugar com cada vez mais iscas e menos conteúdo. Por isso, eu te convido a fazer a curadoria do que você deixa entrar. Escolha quem você segue como escolhe a sua faixa na estrada.
 
 ## A terceira porta: o travesseiro
 
@@ -90,7 +86,7 @@ Pois bem. A partir daí, quando alguém fazia o gesto do revólver e perguntava 
 
 — Eu não tenho medo. É seguro.
 
-E, de fato, nunca vi nada de ruim acontecer no meu trajeto. Pelo menos não perto de mim.
+E, de fato, nunca vi um assalto no meu trajeto. Pelo menos não perto de mim.
 
 Isso não quer dizer que o medo tenha desaparecido. Ele continua existindo, como eu disse lá no começo. A afirmação não apaga o medo; ela decide quem fala mais alto. É a voz do piloto interior respondendo antes que o medo termine a frase.
 

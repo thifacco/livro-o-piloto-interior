@@ -38,5 +38,5 @@ Fica como **Capítulo 3** e deixa de ser candidato a sair. Os capítulos 1 e 2 c
 - [x] Acréscimos do editor aprovados.
 
 **Fechamento**
-- [ ] Leitura final do capítulo inteiro.
-- [ ] Levar para a main e publicar no site.
+- [x] Leitura final do capítulo inteiro (30/11): "nunca vi um assalto no meu trajeto" no lugar de "nada de ruim"; "caro leitor" só em "Em voz alta"; lição aprovada.
+- [x] Aviso de rascunho removido, levado para a main e publicado no site (30/11/2026).
