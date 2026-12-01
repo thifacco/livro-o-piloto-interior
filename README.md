@@ -33,7 +33,7 @@ Os capítulos não estão sendo escritos em ordem. O mapa completo do livro, com
 
 ## Um livro em construção
 
-Tudo aqui é rascunho. Você vai encontrar trechos entre colchetes, que são lacunas ainda por preencher, e notas de edição no começo de cada capítulo. A versão final será publicada em PDF.
+Os capítulos publicados aqui já passaram pela revisão do autor e estão prontos para leitura. Os outros ainda estão na estrada e vão aparecer à medida que forem escritos. A versão final do livro será publicada em PDF.
 
 Este livro é para motociclistas, iniciantes ou experientes, que sentem medo no trânsito. E também para quem nunca pilotou, mas quer aprender a lidar com o medo em qualquer área da vida.
 

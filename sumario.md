@@ -4,7 +4,7 @@ title: Sumário
 
 # Sumário
 
-Uma jornada em quatro partes. Os capítulos com link já têm rascunho; os outros ainda estão na estrada.
+Uma jornada em quatro partes. Os capítulos com link já estão prontos para leitura; os outros ainda estão na estrada.
 
 {% for parte in site.data.sumario %}
 <section class="parte-sumario">
