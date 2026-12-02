@@ -8,7 +8,7 @@
 - parte: "II · O observador"
   capitulos:
     - { numero: 4, titulo: "Faça as pazes com a estrada", arquivo: "capitulos/04-faca-as-pazes-com-a-estrada.md" }
-    - { numero: 5, titulo: "Todo motociclista é um irmão" }
+    - { numero: 5, titulo: "Todo motociclista é um irmão", arquivo: "capitulos/05-todo-motociclista-e-um-irmao.md" }
     - { numero: 6, titulo: "O que a estrada me mostrou sobre os outros" }
     - { numero: 7, titulo: "O que a estrada me mostrou sobre mim" }
     - { numero: 8, titulo: "A Marginal no horário de pico" }

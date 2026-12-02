@@ -1,4 +1,4 @@
-# O Piloto Interior: esboço de estrutura (versão 0.7)
+# O Piloto Interior: esboço de estrutura (versão 0.9)
 
 > Esboço inicial montado a partir da apresentação do Tiago. Serve de mapa para encaixar as resenhas que ele já tem; nomes e ordem vão mudar quando o material chegar.
 
@@ -19,7 +19,7 @@ Um ano, 15.000 km entre a Rodovia dos Bandeirantes e a Marginal Pinheiros, sempr
 
 ### Parte II · O observador (aprender a olhar)
 4. **Faça as pazes com a estrada.** ✅ *pronto em capitulos/04-faca-as-pazes-com-a-estrada.md (Resenha 06, revisado em 01/12/2026; título nasceu na Resenha 01)*. A Lamborghini amarela no Rodoanel, o tédio como professor, os caminhões que mandam na rodovia (km 18 e Sumaré), "é tudo mental", o manto de asfalto (amor e bênção pela estrada) e o bauleto "fica longe". Parar de ver a estrada como inimiga.
-5. **Todo motociclista é um irmão.** *(título do Tiago, nasceu na Resenha 01)* Os mesmos motociclistas que o medo via como ameaça, vistos como irmãos.
+5. **Todo motociclista é um irmão.** ✅ *pronto em capitulos/05-todo-motociclista-e-um-irmao.md (Resenha 07, revisado em 02/12/2026; título nasceu na Resenha 01)*. Os motoclubes e a palavra "irmão", a CG Titan 160 (o medo com forma de motociclista), a resposta aos ladrões e Stephen Covey, o preletor e o capuz, "filho de Deus não ataca filho de Deus" (dois corpos no mesmo lugar), a vibração do corredor, a CB 300 amarela que empurrou a Tiger na raia da USP, o irmão que erra e a oração da partida relida.
 6. **O que a estrada me mostrou sobre os outros.** Comportamentos no trânsito: pressa, raiva, distração, gentileza.
 7. **O que a estrada me mostrou sobre mim.** Observar os próprios pensamentos enquanto pilota.
 8. **A Marginal no horário de pico.** Um capítulo-cenário: o caos como professor.
@@ -44,7 +44,7 @@ Um ano, 15.000 km entre a Rodovia dos Bandeirantes e a Marginal Pinheiros, sempr
 - Fecha com uma **lição prática** curta, que o leitor pode levar.
 
 ## Próximos passos
-1. Receber as resenhas e ideias soltas do Tiago. *(Resenhas 01 a 04 recebidas entre 08 e 21/10/2026; Resenha 05 em 09/11/2026; Resenha 06 em 30/11/2026)*
+1. Receber as resenhas e ideias soltas do Tiago. *(Resenhas 01 a 04 recebidas entre 08 e 21/10/2026; Resenha 05 em 09/11/2026; Resenha 06 em 30/11/2026; Resenha 07 em 02/12/2026)*
 2. Encaixar cada resenha neste mapa (ou ajustar o mapa a elas).
 3. Escolher um capítulo-piloto e desenvolver juntos até virar história.
 4. Definir tom e voz (primeira pessoa, conversa com o leitor).
