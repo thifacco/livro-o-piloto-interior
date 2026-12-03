@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/o-piloto-interior.jpg" alt="Piloto de capacete e jaqueta de couro pretos, com as mãos enluvadas nas laterais do capacete" width="420">
+  <img src="assets/o-piloto-interior.jpg" alt="Capa do livro O Piloto Interior: vista do piloto sobre o guidão e o painel da moto, na Rodovia dos Bandeirantes ao nascer do sol" width="420">
 </p>
 
 <h1 align="center">O Piloto Interior</h1>

@@ -4,7 +4,7 @@ classe: capa
 ---
 
 <div class="capa-topo">
-  <img src="assets/o-piloto-interior.jpg" alt="Piloto de capacete e jaqueta de couro pretos, com as mãos enluvadas nas laterais do capacete">
+  <img src="assets/o-piloto-interior.jpg" alt="Capa do livro O Piloto Interior: vista do piloto sobre o guidão e o painel da moto, na Rodovia dos Bandeirantes ao nascer do sol">
   <div>
     <h1>O Piloto Interior</h1>
     <p class="subtitulo">Motociclismo e mente forte: 15.000 km entre a Bandeirantes e a Marginal Pinheiros, e o que aconteceu dentro do capacete.</p>
