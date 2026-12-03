@@ -10,6 +10,8 @@
 
 Seja bem-vindo. Este repositório guarda um livro que está sendo escrito agora, capítulo por capítulo.
 
+📖 **Leia no site: [thifacco.github.io/livro-o-piloto-interior](https://thifacco.github.io/livro-o-piloto-interior/)**
+
 Durante um ano, rodei 15.000 km de moto entre Limeira e São Paulo, sempre no horário de pico. A estrada é o cenário, mas a história de verdade é outra: como o medo deu lugar a uma mente forte, construída com meditação, observação e resiliência, e como isso virou uma forma de pilotar com segurança.
 
 **O Piloto Interior** é o lado de cada um de nós que quer fazer a diferença. A voz calma que aparece quando o medo grita.
@@ -26,6 +28,9 @@ Durante um ano, rodei 15.000 km de moto entre Limeira e São Paulo, sempre no ho
 |---|---|
 | I · O medo | [1. A janela do ônibus](capitulos/01-a-janela-do-onibus.md) |
 | I · O medo | [2. O primeiro dia](capitulos/02-o-primeiro-dia.md) |
+| I · O medo | [3. Anatomia do medo](capitulos/03-anatomia-do-medo.md) |
+| II · O observador | [4. Faça as pazes com a estrada](capitulos/04-faca-as-pazes-com-a-estrada.md) |
+| II · O observador | [5. Todo motociclista é um irmão](capitulos/05-todo-motociclista-e-um-irmao.md) |
 | III · A prática | [10. Mentalize o caminho, pilote com a mente](capitulos/10-mentalize-o-caminho.md) |
 | III · A prática | [13. A máquina é do tamanho do piloto](capitulos/13-a-maquina-e-do-tamanho-do-piloto.md) |
 
