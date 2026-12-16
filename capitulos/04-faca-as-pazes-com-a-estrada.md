@@ -36,11 +36,13 @@ Foi aí que eu entendi o que significava, na prática, aquela ideia que tinha na
 
 O tédio nos empurra para a distração. A gente procura qualquer coisa que faça o tempo passar mais rápido: a música, o celular, a conversa no intercomunicador, o pensamento em tudo o que vai fazer quando chegar.
 
-É aí que o ser humano comete o maior erro da vida: mentalmente, ele foge do presente para viver no futuro. E a vida acontece agora. Este exato momento é tudo o que a gente tem.
+É aí que o ser humano comete o maior erro da vida: mentalmente, ele foge do presente para viver no futuro. E a vida acontece agora. Este exato momento é tudo que temos.
 
-Eu não sou melhor que ninguém nisso. Antes dos primeiros 30 minutos, ou dos primeiros 30 quilômetros, eu percebo que a minha respiração está curta, ofegante, ansiosa. Mal comecei a rodar e já quero chegar o mais rápido possível.
+Eu não sou melhor que ninguém nisso. Alcançar a perfeição é uma dificuldade constante. Logo que começo a pilotar em estrada aberta, tenho dificuldade para me concentrar. Minha respiração ainda está ofegante, a mente ansiosa, querendo chegar ao destino como um foguete que acabou de decolar.
 
-Mas o tédio é um grande professor. Quando eu paro de brigar com ele, ele me coloca num estado de consciência que eu não sei explicar direito. É como se as portas da percepção se abrissem de um jeito natural. Uma lucidez bem diferente daquela que Aldous Huxley e Jim Morrison perseguiam: não vem de fora, vem de ficar.
+Percebo que só depois de uns 30 quilômetros rodados, por volta de 30 minutos, meu corpo tende a relaxar, os pensamentos encontram a sintonia e eu mergulho no transe mental que a rodovia proporciona. A 120 km/h, eu vivo o momento presente. O tédio passa a ser maravilhoso, e eu me pego refletindo sobre o que aquilo significa para mim.
+
+É que o tédio é um grande professor. Quando eu paro de brigar com ele, ele me coloca num estado de consciência que eu não sei explicar direito. É como se as portas da percepção se abrissem de um jeito natural. Uma lucidez bem diferente daquela que Aldous Huxley e Jim Morrison perseguiam: não vem de fora, vem de ficar.
 
 Depois que você aceita que é impossível fugir do tédio, o tempo na estrada fica suave. Você dispensa o celular, dispensa a música no intercomunicador. É o poder do agora: um convite a viver o presente, a se conectar com a natureza (sim, há muita natureza ao redor da estrada), a sentir o calor do sol, a perceber como a luz da noite é linda.
 
