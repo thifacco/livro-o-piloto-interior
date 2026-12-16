@@ -96,6 +96,10 @@ Mas o trabalho não para por aqui. A afirmação precisa ser confirmada todos os
 
 Por isso, todos os dias, eu reafirmo. E não basta pensar: é preciso dizer as palavras em voz alta, para que o corpo também escute.
 
+As pessoas falam muito sobre o universo, cada uma do jeito que acredita que ele funciona. Para mim, ele é real, e responde à repetição: aquilo que dizemos com frequência tende a acontecer. As afirmações e as negações que você diz em voz alta têm um magnetismo; o seu subconsciente está sempre escutando. É assim que cada um molda o próprio universo.
+
+No trânsito, toda a atenção é necessária para evitar acidentes e furtos. Você precisa ter o pensamento correto o tempo todo. Por isso, nunca diga, nem por brincadeira, que algo ruim possa acontecer com você. Afirmar e prestar atenção caminham juntos.
+
 *Pilotar é seguro. Eu não tenho medo. São Paulo é uma cidade próspera, e eu tenho o meu lugar nela. Eu me sinto onde devo estar.*
 
 Depois, agradeço. Do fundo do coração. Porque essa é a minha oportunidade do momento, e eu a agarro com todas as minhas forças e cuido dela para que dê frutos.
