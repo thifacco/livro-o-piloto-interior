@@ -30,10 +30,6 @@ Não preciso abraçar quem me apontou uma arma. Mas também não vou deixar que 
 
 Anos atrás, li em *Os 7 hábitos das pessoas altamente eficazes*, de Stephen Covey, uma lição que só fui entender de verdade em cima da moto: "Não é o que nos acontece que nos magoa, mas a resposta que damos ao episódio." O assalto aconteceu, e isso eu não posso mudar. Mas a resposta é minha. Durante três anos, ela foi o medo de cada moto que parava ao meu lado. Hoje eu escolho outra.
 
-Ver o irmão não é fingir que o perigo não existe. Já disse isso no capítulo sobre o medo e repito aqui: eu continuo olhando os retrovisores e continuo prevendo quem vai trocar de faixa. A atenção não muda.
-
-O que muda é o que eu carrego enquanto presto atenção. Com raiva e medo, o corpo endurece, a respiração encurta, e eu piloto como quem está numa guerra. Vendo irmãos, o corpo solta, e eu piloto como quem está numa estrada.
-
 Certo dia, numa reunião da Seicho-No-Ie, ouvi de um preletor uma ideia que nunca mais me largou. Quando olhamos para uma pessoa, decidimos em milésimos de segundo, em pensamento, o julgamento que vamos fazer dela. E esse julgamento muda tudo o que pode, ou não, acontecer entre nós, agora e depois. Ele emana uma energia, boa ou ruim, que chega até o outro.
 
 O exemplo que ele deu ficou gravado. Você está andando na rua e cruza com alguém de capuz cobrindo a cabeça. Se você o julga como ladrão, e ele for mesmo um, é como se despertasse nele o chamado: *opa, alguém requisitou meus serviços*. Na mesma situação, se você o enxerga como um filho de Deus, mesmo sabendo que ele seria capaz de coisas horríveis, a energia dele se iguala à sua. E então algo bom pode acontecer. Nem que seja um sorriso.
@@ -120,7 +116,13 @@ A oração que eu faço desde o primeiro dia, antes de sair de casa, tem uma fra
 
 *Somente pessoas boas chegam perto de mim.*
 
-No começo, eu a dizia como um escudo, quase como um pedido para que os maus ficassem longe. Hoje eu a entendo de outro jeito. Quando eu saio de casa vendo irmãos, as pessoas que chegam perto de mim encontram um piloto calmo, previsível, que dá passagem e agradece. É muito mais difícil um conflito nascer ao lado de alguém assim.
+No começo, eu a dizia como um escudo, quase como um pedido para que os maus ficassem longe. Mas evitar as pessoas não era a solução. É impossível controlar quem está na estrada, e todos temos os mesmos direitos de estar nela.
+
+Essa reflexão me fez lembrar do livro *Cem dias entre céu e mar*, do Amyr Klink. Ele conta que passou anos desenvolvendo soluções para que o barco não virasse no mar, com medo de naufragar. Quanto mais ele resolvia os problemas, mais problemas novos apareciam. Até que inverteu o raciocínio: tirou o foco de manter o barco em pé e aceitou que o tombamento era inevitável. Ia acontecer, prevendo ou não. O barco em que ele atravessou o Atlântico Sul a remo, sozinho, da Namíbia ao Brasil, em 1984, levava um estoque da própria água do mar na parte mais baixa do casco. Sempre que o barco virava, esse peso fazia força contra o tombo e o trazia de volta à superfície.
+
+Esse modo de pensar do Amyr mudou minha vida em muitos aspectos. Deixei de brigar com as possibilidades e levei essa visão para o que eu via pela janela do ônibus.
+
+Hoje eu entendo a oração de outro jeito. Eu não consigo escolher quem está próximo a mim, mas posso ser alguém melhor ao lado dessa pessoa, e essa energia muda tudo. Quando eu saio de casa, as pessoas que chegam perto de mim encontram um piloto calmo, previsível, que dá passagem e agradece. É muito mais difícil um conflito nascer ao lado de alguém assim.
 
 Eu não controlo quem está na estrada. Mas controlo quem eles encontram quando chegam perto de mim.
 
