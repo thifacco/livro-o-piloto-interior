@@ -1,4 +1,4 @@
-# O Piloto Interior: esboço de estrutura (versão 1.0)
+# O Piloto Interior: esboço de estrutura (versão 1.1)
 
 > Esboço inicial montado a partir da apresentação do Tiago. Serve de mapa para encaixar as resenhas que ele já tem; nomes e ordem vão mudar quando o material chegar.
 
@@ -21,7 +21,7 @@ Um ano, 15.000 km entre a Rodovia dos Bandeirantes e a Marginal Pinheiros, sempr
 4. **Faça as pazes com a estrada.** ✅ *pronto em capitulos/04-faca-as-pazes-com-a-estrada.md (Resenha 06, revisado em 01/12/2026; título nasceu na Resenha 01)*. A Lamborghini amarela no Rodoanel, o tédio como professor, os caminhões que mandam na rodovia (km 18 e Sumaré), "é tudo mental", o manto de asfalto (amor e bênção pela estrada) e o bauleto "fica longe". Parar de ver a estrada como inimiga.
 5. **Todo motociclista é um irmão.** ✅ *pronto em capitulos/05-todo-motociclista-e-um-irmao.md (Resenha 07, revisado em 02/12/2026; título nasceu na Resenha 01)*. Os motoclubes e a palavra "irmão", a CG Titan 160 (o medo com forma de motociclista), a resposta aos ladrões e Stephen Covey, o preletor e o capuz, "filho de Deus não ataca filho de Deus" (dois corpos no mesmo lugar), a vibração do corredor, a CB 300 amarela que empurrou a Tiger na raia da USP, o irmão que erra e a oração da partida relida.
 6. **O que a estrada me mostrou sobre os outros.** ✅ *pronto em capitulos/06-o-que-a-estrada-me-mostrou-sobre-os-outros.md (Resenha 08, revisado em 22/12/2026)*. A origem da paixão: 1998, a oficina, a Biz 100 azul, a blitz e a delegacia, o jovem aprendiz; 18 anos longe da moto e a volta em 2023 com a XTZ 150; o valor da informação; vestuário ("não é luxo, é segurança"); a elegância de quem pilota; os dois pilotos no semáforo.
-7. **O que a estrada me mostrou sobre mim.** Observar os próprios pensamentos enquanto pilota.
+7. **O que a estrada me mostrou sobre mim.** ✅ *pronto em capitulos/07-o-que-a-estrada-me-mostrou-sobre-mim.md (Resenha 09, revisado em 22/12/2026)*. O diário de 17/03/2026: a cabeça cheia na Bandeirantes, fones e música, 168 km/h no velocímetro, a voz "sou pai", a sorte, a noite no hotel em São Paulo, "esquecer não é aprender" e a volta no dia seguinte com os três minutos de meditação.
 8. **A Marginal no horário de pico.** Um capítulo-cenário: o caos como professor.
 
 ### Parte III · A prática (construir a mente forte)
@@ -44,7 +44,7 @@ Um ano, 15.000 km entre a Rodovia dos Bandeirantes e a Marginal Pinheiros, sempr
 - Fecha com uma **lição prática** curta, que o leitor pode levar.
 
 ## Próximos passos
-1. Receber as resenhas e ideias soltas do Tiago. *(Resenhas 01 a 04 recebidas entre 08 e 21/10/2026; Resenha 05 em 09/11/2026; Resenha 06 em 30/11/2026; Resenha 07 em 02/12/2026; Resenha 08 em 21-22/12/2026)*
+1. Receber as resenhas e ideias soltas do Tiago. *(Resenhas 01 a 04 recebidas entre 08 e 21/10/2026; Resenha 05 em 09/11/2026; Resenha 06 em 30/11/2026; Resenha 07 em 02/12/2026; Resenha 08 em 21-22/12/2026; Resenha 09 em 22/12/2026)*
 2. Encaixar cada resenha neste mapa (ou ajustar o mapa a elas).
 3. Escolher um capítulo-piloto e desenvolver juntos até virar história.
 4. Definir tom e voz (primeira pessoa, conversa com o leitor).

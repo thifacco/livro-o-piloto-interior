@@ -32,6 +32,7 @@ Durante um ano, rodei 15.000 km de moto entre Limeira e São Paulo, sempre no ho
 | II · O observador | [4. Faça as pazes com a estrada](capitulos/04-faca-as-pazes-com-a-estrada.md) |
 | II · O observador | [5. Todo motociclista é um irmão](capitulos/05-todo-motociclista-e-um-irmao.md) |
 | II · O observador | [6. O que a estrada me mostrou sobre os outros](capitulos/06-o-que-a-estrada-me-mostrou-sobre-os-outros.md) |
+| II · O observador | [7. O que a estrada me mostrou sobre mim](capitulos/07-o-que-a-estrada-me-mostrou-sobre-mim.md) |
 | III · A prática | [10. Mentalize o caminho, pilote com a mente](capitulos/10-mentalize-o-caminho.md) |
 | III · A prática | [13. A máquina é do tamanho do piloto](capitulos/13-a-maquina-e-do-tamanho-do-piloto.md) |
 
