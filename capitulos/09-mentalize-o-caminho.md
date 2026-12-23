@@ -1,4 +1,4 @@
-# Capítulo 10: Mentalize o caminho, pilote com a mente
+# Capítulo 9: Mentalize o caminho, pilote com a mente
 
 Este é um dos capítulos que mais vivo nesta história. Talvez porque ele não tenha propriamente um fim: eu continuo vivendo cada linha dele sempre que subo na moto e acelero, para onde quer que seja.
 

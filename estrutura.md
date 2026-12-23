@@ -1,4 +1,4 @@
-# O Piloto Interior: esboço de estrutura (versão 1.2)
+# O Piloto Interior: esboço de estrutura (versão 1.3)
 
 > Esboço inicial montado a partir da apresentação do Tiago. Serve de mapa para encaixar as resenhas que ele já tem; nomes e ordem vão mudar quando o material chegar.
 
@@ -25,18 +25,17 @@ Um ano, 15.000 km entre a Rodovia dos Bandeirantes e a Marginal Pinheiros, sempr
 8. **A Marginal no horário de pico.** ✅ *pronto em capitulos/08-a-marginal-no-horario-de-pico.md (Resenha 10, revisado em 23/12/2026)*. Pipeline na lua de mel (2014), o gelo na barriga com a contratação, "eu pilotei na Marginal Pinheiros em horário de pico"; ler o mar, a hesitação derruba, a onda não é inimiga. O caos como professor.
 
 ### Parte III · A prática (construir a mente forte)
-9. **Meditar antes de girar a chave.** Como começou o ritual e o que mudou. A oração da partida (Resenha 02) é a semente.
-10. **Mentalize o caminho, pilote com a mente.** ✅ *pronto em capitulos/10-mentalize-o-caminho.md (Resenha 03, revisado em 30/11/2026)*. Taniguchi, James Hunt (Rush) e Senna; a noite anterior; os 3 minutos de olhos fechados percorrendo todo o trajeto até a Praça Masaharu Taniguchi.
-11. **Foco: a arte de estar só aqui.** Atenção plena aplicada à pilotagem.
-12. **Resiliência: os dias ruins.** Chuva, cansaço, quase-acidentes, e voltar no dia seguinte.
-13. **A máquina é do tamanho do piloto.** ✅ *pronto em capitulos/13-a-maquina-e-do-tamanho-do-piloto.md (Resenha 04, revisado em 30/11/2026)*. Absorve "Pilotagem segura como filosofia". Do cavalo à máquina, atravessar o caos vs produzir o caos, três conversas no posto, o broche 100%.
+9. **Mentalize o caminho, pilote com a mente.** ✅ *pronto em capitulos/09-mentalize-o-caminho.md (Resenha 03, revisado em 30/11/2026)*. Taniguchi, James Hunt (Rush) e Senna; a noite anterior; os 3 minutos de olhos fechados percorrendo todo o trajeto até a Praça Masaharu Taniguchi.
+10. **A máquina é do tamanho do piloto.** ✅ *pronto em capitulos/10-a-maquina-e-do-tamanho-do-piloto.md (Resenha 04, revisado em 30/11/2026)*. Absorve "Pilotagem segura como filosofia". Do cavalo à máquina, atravessar o caos vs produzir o caos, três conversas no posto, o broche 100%.
 
 ### Parte IV · O Piloto Interior (a transformação)
-14. **15.000 km depois.** Quem chegou ao fim do ano não é quem começou.
-15. **Levando a estrada para a vida.** Como a mente forte vale fora da moto.
-16. **Epílogo: para você que vai sair de casa amanhã.** Um convite ao leitor.
+11. **15.000 km depois.** Quem chegou ao fim do ano não é quem começou.
+12. **Levando a estrada para a vida.** Como a mente forte vale fora da moto.
+13. **Epílogo: para você que vai sair de casa amanhã.** Um convite ao leitor.
 
 **Apêndice (opcional):** o ritual de meditação pré-pilotagem passo a passo; checklist do piloto interior.
+
+> *v1.3 (23/12/2026): a pedido do Tiago, saíram da Parte III os antigos capítulos 9 (Meditar antes de girar a chave), 11 (Foco: a arte de estar só aqui) e 12 (Resiliência: os dias ruins). O livro passou a ter 13 capítulos: "Mentalize o caminho" virou o Cap. 9 e "A máquina é do tamanho do piloto" o Cap. 10. Nas notas do editor antigas, "Cap. 10" e "Cap. 13" se referem a esses dois.*
 
 ## Formato de cada capítulo (proposta)
 - Abre com uma **cena real** da estrada (história).

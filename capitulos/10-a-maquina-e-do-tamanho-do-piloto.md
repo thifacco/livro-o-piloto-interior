@@ -1,4 +1,4 @@
-# Capítulo 13: A máquina é do tamanho do piloto
+# Capítulo 10: A máquina é do tamanho do piloto
 
 Este é outro capítulo que nasceu na minha cabeça muito antes de chegar ao papel. Pensei nesse nome observando o que as pessoas, motociclistas ou não, comentam sobre as motos de alta cilindrada.
 
