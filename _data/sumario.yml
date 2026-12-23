@@ -11,7 +11,7 @@
     - { numero: 5, titulo: "Todo motociclista é um irmão", arquivo: "capitulos/05-todo-motociclista-e-um-irmao.md" }
     - { numero: 6, titulo: "O que a estrada me mostrou sobre os outros", arquivo: "capitulos/06-o-que-a-estrada-me-mostrou-sobre-os-outros.md" }
     - { numero: 7, titulo: "O que a estrada me mostrou sobre mim", arquivo: "capitulos/07-o-que-a-estrada-me-mostrou-sobre-mim.md" }
-    - { numero: 8, titulo: "A Marginal no horário de pico" }
+    - { numero: 8, titulo: "A Marginal no horário de pico", arquivo: "capitulos/08-a-marginal-no-horario-de-pico.md" }
 - parte: "III · A prática"
   capitulos:
     - { numero: 9, titulo: "Meditar antes de girar a chave" }
