@@ -14,10 +14,13 @@
     - { numero: 8, titulo: "A Marginal no horário de pico", arquivo: "capitulos/08-a-marginal-no-horario-de-pico.md" }
 - parte: "III · A prática"
   capitulos:
-    - { numero: 9, titulo: "Mentalize o caminho, pilote com a mente", arquivo: "capitulos/09-mentalize-o-caminho.md" }
-    - { numero: 10, titulo: "A máquina é do tamanho do piloto", arquivo: "capitulos/10-a-maquina-e-do-tamanho-do-piloto.md" }
+    - { numero: 9, titulo: "Meditar antes de girar a chave" }
+    - { numero: 10, titulo: "Mentalize o caminho, pilote com a mente", arquivo: "capitulos/10-mentalize-o-caminho.md" }
+    - { numero: 11, titulo: "Foco: a arte de estar só aqui" }
+    - { numero: 12, titulo: "Resiliência: os dias ruins" }
+    - { numero: 13, titulo: "A máquina é do tamanho do piloto", arquivo: "capitulos/13-a-maquina-e-do-tamanho-do-piloto.md" }
 - parte: "IV · O Piloto Interior"
   capitulos:
-    - { numero: 11, titulo: "15.000 km depois" }
-    - { numero: 12, titulo: "Levando a estrada para a vida" }
-    - { numero: 13, titulo: "Epílogo: para você que vai sair de casa amanhã" }
+    - { numero: 14, titulo: "15.000 km depois" }
+    - { numero: 15, titulo: "Levando a estrada para a vida" }
+    - { numero: 16, titulo: "Epílogo: para você que vai sair de casa amanhã" }
