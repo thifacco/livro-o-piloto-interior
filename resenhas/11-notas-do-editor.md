@@ -14,6 +14,13 @@
 - **Para levar com você:** proposta minha.
 - Corrigi "houveram dias" para "houve dias" e "advinha" para "adivinha" no texto do capítulo (a resenha original ficou intacta).
 
+## Parte 2: O que aconteceu com a Tiger (28/12/2026)
+Texto original em resenhas/11b-o-que-aconteceu-com-a-tiger.md. Virou a seção "O que aconteceu com a Tiger", depois de "Repensar o esforço". A pane da Marginal é a do cap. 5 (ambulância, CB 300 amarela). Acréscimos meus: "a última gota" e "Fiel à minha mania de dar nomes às motos" (o cap. 5 diz que ele dá nomes às motos). Corrigi "flexa", "sai", "para para".
+
+Perguntas da parte 2:
+- **Peso:** o livro usa 237 kg para a Tiger. A V-Strom 650 XT costuma aparecer com cerca de 215 kg, o que dá uns 20 kg de diferença, não 40. Confirmar o número.
+- **Fecho:** o capítulo termina em "procurar um novo emprego". A busca pelo emprego entra em outro capítulo?
+
 ## Perguntas
 1. **O que te fez continuar?** É a pergunta mais importante do capítulo. Nos dias em que você repensou todo o esforço, o que te segurou na moto? Família, oração, a lembrança do ônibus, a própria estrada?
 2. **Trocou a Tiger** por uma moto mais confiável (28/12). Tiago quer contar a troca em outra conversa; aqui o capítulo só registra a vontade de trocar.

@@ -80,6 +80,32 @@ Mas, com o tempo, eu entendi uma coisa que a estrada já vinha me ensinando de o
 
 O dia em que a moto quebra é um dia ruim. Mas ele não é a estrada inteira. Quinze mil quilômetros são feitos de muitos dias, e alguns deles terminam de carona num guincho. O que define o homem máquina não é o dia em que a moto não pegou. É o dia seguinte, quando ela volta da oficina, e ele bate no botão de partida mais uma vez.
 
+## O que aconteceu com a Tiger
+
+Eu bati nesse botão muitas vezes. Até o dia em que não deu mais.
+
+Perdi a esperança de continuar com a Tiger no dia em que ela voltou da oficina pela última vez. Foi logo depois daquela manhã em que ela morreu no meio do trânsito da Marginal Pinheiros, atrás da ambulância, e um irmão numa CB 300 amarela me empurrou até a ponte da Cidade Universitária. Quem leu o capítulo 5 conhece essa história. O que eu não contei lá é que ela foi a última gota.
+
+Ao todo, gastei mais de oito mil reais com a manutenção dela em um ano.
+
+Fiz as contas das alternativas. O ônibus, que eu já conhecia bem demais. Os aplicativos de carona. Ou o carro próprio, dividindo as despesas com mais três passageiros aleatórios. Nenhuma delas ia me alegrar por muito tempo. Além de somar duas horas ou mais de trânsito por dia, carro anda na faixa. Não tem corredor.
+
+Eu amava a Tiger. Era a minha Fera de Luz. Mas era hora de procurar uma substituta à altura, para continuar a minha aventura trabalhando em São Paulo.
+
+Foi aí que a Suzuki V-Strom 650 XT entrou na minha vida. Parecia que ela tinha me escolhido. Fiel à minha mania de dar nomes às motos, ela virou a Pantera. A concessionária pagou bem na troca, e eu saí de lá muito feliz com o negócio.
+
+Moto nova, vida nova.
+
+A V-Strom tem um motor forte na arrancada e mais suave para pilotar em alta rotação. E tem quase quarenta quilos a menos que a Tiger. Manobrar com ela na Marginal é uma delícia, quase uma dança. Mais leve, mais ágil, e com um motor que responde quando eu preciso.
+
+Estava tudo perfeito de novo.
+
+Até que veio a notícia: o banco decidiu acrescentar mais um dia presencial para quem era contratado no modelo híbrido.
+
+Aquilo me atingiu como uma flecha. Eu já gastava de doze a quinze horas por semana, além do expediente, só para estar presente dois dias. Três seriam inviáveis.
+
+Só me restava uma coisa a fazer: procurar um novo emprego.
+
 ---
 
 **Para levar com você**
