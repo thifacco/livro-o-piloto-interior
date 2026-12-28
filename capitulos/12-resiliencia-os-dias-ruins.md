@@ -58,7 +58,7 @@ Não pegou. De novo.
 
 Liguei para o Carlinhos ali mesmo, no estacionamento do posto. Com ele do outro lado da linha, tentamos de tudo para fazer a Tiger ligar. Uma alternativa, outra, mais outra. Nada.
 
-Acionei o seguro, e eles me mandaram um guincho. Liguei de novo para o Carlinhos, agora para avisar que a moto estava a caminho. Comigo junto, de carona.
+Acionei o seguro, e eles me mandaram um guincho. Avisei o Carlinhos que a moto estava a caminho. Comigo junto, de carona.
 
 Lembro de voltar pela mesma Bandeirantes que eu tinha acabado de percorrer, só que no sentido contrário, sentado na cabine do guincho, com a Tiger amarrada atrás. [Confirmar: o guincho levou a moto de volta para Limeira? Teve conversa com o motorista?] A estrada que eu tinha aprendido a amar passava pela janela de novo. E, outra vez, eu era passageiro.
 
