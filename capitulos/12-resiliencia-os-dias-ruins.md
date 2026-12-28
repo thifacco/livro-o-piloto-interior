@@ -40,8 +40,6 @@ E lá ela ficava. Por dias. Às vezes, semanas inteiras.
 
 E eu voltava para o ônibus.
 
-Quem leu o começo deste livro sabe o que o ônibus significava para mim. Era a janela, o tédio, a culpa da moto parada na garagem. Voltar para ele, depois de ter conquistado a estrada, tinha um gosto amargo. [Como você se sentia nesses dias, de volta à janela do ônibus? Olhava as motos de novo, como no primeiro capítulo?]
-
 E havia um custo que ninguém via. Do ônibus, eu não conseguia parar às sete para testar as minhas entregas. Alguém do time precisava fazer por mim. Isso significava negociar com o meu coordenador, pedir ajuda, dever favor. E, no fim do mês, aparecia no meu relatório de produtividade.
 
 A moto quebrada não ficava só na oficina. Ela entrava no meu trabalho.
