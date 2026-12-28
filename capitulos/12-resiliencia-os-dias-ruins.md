@@ -20,7 +20,11 @@ O notebook do banco é blindado em segurança, e não deixa ninguém trabalhar e
 
 Quem leu o capítulo sobre mentalizar o caminho talvez se lembre dele. Ele está lá, no meu trajeto de olhos fechados, entre a Serra do Japi e o pedágio de Caieiras. Só que, na mentalização, eu passava por ele. Na vida real, eu parava.
 
-Eu estacionava a Tiger, pedia um café, abria o notebook, entrava na rede interna e testava a entrega. Ainda de jaqueta, com o capacete na cadeira ao lado. [Como era esse momento? Você fazia sozinho, com o time numa chamada, com fone? Tinha alguma tensão especial quando o teste falhava?] Depois guardava tudo e voltava para a estrada, para fazer o resto do caminho até São Paulo.
+Eu estacionava a Tiger, pedia um café, abria o notebook, entrava na rede interna e testava a entrega. Ainda de jaqueta, com o capacete na cadeira ao lado.
+
+Eu fazia isso sozinho. O time só começava a trabalhar às nove. Ali, naquela mesa de posto, a responsabilidade era toda minha. Se o teste desse errado, era eu quem tinha que voltar a mudança e avisar o meu coordenador, antes que qualquer cliente percebesse.
+
+Depois guardava tudo e voltava para a estrada, para fazer o resto do caminho até São Paulo.
 
 Parece pouco. Não era. Toda semana, a minha viagem tinha uma pausa que não era minha.
 

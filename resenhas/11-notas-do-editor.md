@@ -20,7 +20,7 @@
 3. **O guincho:** levou a moto para Limeira? Você voltou na cabine pela Bandeirantes? Teve conversa com o motorista?
 4. **O defeito:** você lembra qual era?
 5. **O Carlinhos:** alguma frase ou jeito dele que ficou marcado?
-6. **O momento no Graal:** como era testar a entrega ali (sozinho, em chamada com o time, de jaqueta)? Alguma vez o teste falhou no posto?
+6. ~~**O momento no Graal**~~ respondida em 28/12: sozinho, o time começava às 9h; se falhasse, voltava a mudança e avisava o coordenador.
 7. **De volta ao ônibus:** como se sentia nesses dias? Olhava as motos pela janela de novo?
 8. **A meditação:** o que você fazia, na prática, para não levar a frustração para a viagem seguinte?
 9. **Nível de detalhe do banco:** está confortável com "notebook blindado em segurança" e com os horários das entregas no livro?
