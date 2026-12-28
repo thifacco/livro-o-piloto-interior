@@ -15,7 +15,7 @@
 - Corrigi "houveram dias" para "houve dias" e "advinha" para "adivinha" no texto do capítulo (a resenha original ficou intacta).
 
 ## Parte 2: O que aconteceu com a Tiger (28/12/2026)
-Texto original em resenhas/11b-o-que-aconteceu-com-a-tiger.md. Virou a seção "O que aconteceu com a Tiger", depois de "Repensar o esforço". A pane da Marginal é a do cap. 5 (ambulância, CB 300 amarela). Acréscimos meus: "a última gota" e "Fiel à minha mania de dar nomes às motos" (o cap. 5 diz que ele dá nomes às motos). Corrigi "flexa", "sai", "para para".
+Texto original em resenhas/11b-o-que-aconteceu-com-a-tiger.md. Virou a seção "Uma substituta à altura" (título escolhido pelo Tiago em 28/12), depois de "Repensar o esforço". A pane da Marginal é a do cap. 5 (ambulância, CB 300 amarela). Acréscimos meus: "a última gota" e "Fiel à minha mania de dar nomes às motos" (o cap. 5 diz que ele dá nomes às motos). Corrigi "flexa", "sai", "para para".
 
 Perguntas da parte 2:
 - **Peso:** o livro usa 237 kg para a Tiger. A V-Strom 650 XT costuma aparecer com cerca de 215 kg, o que dá uns 20 kg de diferença, não 40. Confirmar o número.

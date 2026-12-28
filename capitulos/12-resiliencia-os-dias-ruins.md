@@ -78,7 +78,7 @@ Mas, com o tempo, eu entendi uma coisa que a estrada já vinha me ensinando de o
 
 O dia em que a moto quebra é um dia ruim. Mas ele não é a estrada inteira. Quinze mil quilômetros são feitos de muitos dias, e alguns deles terminam de carona num guincho. O que define o homem máquina não é o dia em que a moto não pegou. É o dia seguinte, quando ela volta da oficina, e ele bate no botão de partida mais uma vez.
 
-## O que aconteceu com a Tiger
+## Uma substituta à altura
 
 Eu bati nesse botão muitas vezes. Até o dia em que não deu mais.
 
