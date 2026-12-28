@@ -1,7 +1,5 @@
 # Capítulo 12: Resiliência: os dias ruins
 
-> *Rascunho 0.1 (28/12/2026), a partir da Resenha 11. Trechos entre colchetes são lacunas para o Tiago preencher.*
-
 Nem tudo são flores.
 
 Houve dias bem ruins. Daqueles de perder a esperança em continuar. E, quase sempre, eles não começavam na estrada. Começavam às cinco da manhã, antes de eu tirar a Tiger da garagem.
@@ -60,9 +58,9 @@ Liguei para o Carlinhos ali mesmo, no estacionamento do posto. Com ele do outro 
 
 Acionei o seguro, e eles me mandaram um guincho. Avisei o Carlinhos que a moto estava a caminho. Comigo junto, de carona.
 
-Lembro de voltar pela mesma Bandeirantes que eu tinha acabado de percorrer, só que no sentido contrário, sentado na cabine do guincho, com a Tiger amarrada atrás. [Confirmar: o guincho levou a moto de volta para Limeira? Teve conversa com o motorista?] A estrada que eu tinha aprendido a amar passava pela janela de novo. E, outra vez, eu era passageiro.
+Lembro de voltar pela mesma Bandeirantes que eu tinha acabado de percorrer, só que no sentido contrário, sentado na cabine do guincho, com a Tiger amarrada atrás. A estrada que eu tinha aprendido a amar passava pela janela de novo. E, outra vez, eu era passageiro.
 
-Perdi o dia de trabalho. A Tiger ficou o resto daquela semana na oficina, até o Carlinhos achar o defeito. [Qual era o defeito, se você lembrar?]
+Perdi o dia de trabalho. A Tiger ficou o resto daquela semana na oficina, até o Carlinhos achar o defeito.
 
 Depois de resolvido, a conta: mil e duzentos reais.
 

@@ -33,6 +33,6 @@ Perguntas da parte 2:
 9. **Nível de detalhe do banco:** está confortável com "notebook blindado em segurança" e com os horários das entregas no livro?
 
 ## Checklist
-- [ ] Leitura do Tiago e respostas às perguntas
-- [ ] Preencher as lacunas entre colchetes
-- [ ] Remover o aviso de rascunho, ligar no sumário do site e publicar na main (com ok do Tiago)
+- [x] Leitura do Tiago (28/12): comentários pontuais aplicados; aprovou tudo, inclusive "quase quarenta quilos" e os acréscimos do editor.
+- [x] Lacunas do guincho e do defeito removidas sem resposta (frase da volta na cabine do guincho ficou, aprovada).
+- [x] Aviso de rascunho removido, ligado no sumário do site e publicado na main em 28/12/2026.
