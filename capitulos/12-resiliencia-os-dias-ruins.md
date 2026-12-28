@@ -74,7 +74,7 @@ Cada vez que a Tiger dava problema, ou que eu perdia uma janela de mudança, eu 
 
 Valia a pena? Acordar de madrugada, parar no posto, testar a entrega no meio do caminho, pagar a oficina, voltar para o ônibus, pedir ajuda ao time, explicar ao coordenador. Tudo isso para ir trabalhar em São Paulo.
 
-Eu não vou fingir que a resposta veio fácil. Houve dias em que eu quis desistir. [Teve algum momento concreto em que você pensou em vender a Tiger, ou em parar de ir de moto? O que te segurou?]
+Eu não vou fingir que a resposta veio fácil. Houve dias em que eu quis desistir. Pensei seriamente em trocar a Tiger por uma moto mais confiável. Uma japonesa, talvez, dessas que pegam no primeiro toque todas as manhãs. [Você chegou a trocar ou ficou com a Tiger? O que te fez decidir?]
 
 Mas, com o tempo, eu entendi uma coisa que a estrada já vinha me ensinando de outro jeito. Resiliência não é não duvidar. É duvidar e montar de novo.
 

@@ -16,7 +16,7 @@
 
 ## Perguntas
 1. **O que te fez continuar?** É a pergunta mais importante do capítulo. Nos dias em que você repensou todo o esforço, o que te segurou na moto? Família, oração, a lembrança do ônibus, a própria estrada?
-2. **Pensou em vender a Tiger** ou em parar de ir de moto? Se sim, como foi essa conversa (consigo, com a esposa)?
+2. **Pensou em vender a Tiger?** Sim, pensou em trocar por uma moto mais confiável (28/12). Falta: trocou ou ficou? Por quê?
 3. **O guincho:** levou a moto para Limeira? Você voltou na cabine pela Bandeirantes? Teve conversa com o motorista?
 4. **O defeito:** você lembra qual era?
 5. ~~**O Carlinhos**~~ respondida em 28/12: "a força da arrancada dela era igual ao esforço pra colocar ela de volta à pista", dando risada.
