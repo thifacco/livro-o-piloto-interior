@@ -22,7 +22,7 @@
 5. ~~**O Carlinhos**~~ respondida em 28/12: "a força da arrancada dela era igual ao esforço pra colocar ela de volta à pista", dando risada.
 6. ~~**O momento no Graal**~~ respondida em 28/12: sozinho, o time começava às 9h; se falhasse, voltava a mudança e avisava o coordenador.
 7. ~~**De volta ao ônibus**~~ parágrafo removido a pedido do Tiago (28/12).
-8. **A meditação:** o que você fazia, na prática, para não levar a frustração para a viagem seguinte?
+8. ~~**A meditação**~~ trecho removido a pedido do Tiago (28/12).
 9. **Nível de detalhe do banco:** está confortável com "notebook blindado em segurança" e com os horários das entregas no livro?
 
 ## Checklist

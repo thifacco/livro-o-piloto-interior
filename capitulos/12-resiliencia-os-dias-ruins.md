@@ -78,10 +78,6 @@ Eu não vou fingir que a resposta veio fácil. Houve dias em que eu quis desisti
 
 Mas, com o tempo, eu entendi uma coisa que a estrada já vinha me ensinando de outro jeito. Resiliência não é não duvidar. É duvidar e montar de novo.
 
-No capítulo 7, eu contei de um dia ruim que veio de dentro, da minha cabeça cheia. Os dias deste capítulo eram de outro tipo. Eles vinham de fora: de um horário que eu não escolhia, de uma moto que não pegava, de uma conta que chegava. E contra eles, a meditação dos três minutos não fazia a Tiger pegar.
-
-O que ela fazia era outra coisa. Ela me impedia de levar o guincho para dentro do capacete na próxima viagem. [Confirmar com o Tiago: era isso? O que ele fazia, na prática, para não carregar a frustração para o dia seguinte?]
-
 O dia em que a moto quebra é um dia ruim. Mas ele não é a estrada inteira. Quinze mil quilômetros são feitos de muitos dias, e alguns deles terminam de carona num guincho. O que define o piloto não é o dia em que ela não pegou. É o dia seguinte, quando ela volta da oficina, e ele bate no botão de partida mais uma vez.
 
 ---
