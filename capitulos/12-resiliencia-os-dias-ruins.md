@@ -72,7 +72,7 @@ E não foi a última.
 
 Cada vez que a Tiger dava problema, ou que eu perdia uma janela de mudança, eu repensava tudo.
 
-Valia a pena? Acordar de madrugada, parar no posto, testar a entrega no meio do caminho, pagar a oficina, voltar para o ônibus, pedir ajuda ao time, explicar ao coordenador. Tudo isso para ir trabalhar de moto.
+Valia a pena? Acordar de madrugada, parar no posto, testar a entrega no meio do caminho, pagar a oficina, voltar para o ônibus, pedir ajuda ao time, explicar ao coordenador. Tudo isso para ir trabalhar em São Paulo.
 
 Eu não vou fingir que a resposta veio fácil. Houve dias em que eu quis desistir. [Teve algum momento concreto em que você pensou em vender a Tiger, ou em parar de ir de moto? O que te segurou?]
 
