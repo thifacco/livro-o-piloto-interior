@@ -34,7 +34,7 @@ E não era só isso.
 
 A Tiger é uma Triumph. Uma moto linda, pesada, que me levou para muito lugar dentro e fora de mim. Mas a engenharia inglesa cobra o seu preço, em tempo e em dinheiro, muito mais do que as japonesas.
 
-O Carlinhos, meu mecânico, quase enlouquecia quando eu aparecia com ela na oficina. Principalmente com os problemas elétricos. [Alguma frase do Carlinhos que ficou marcada? Um jeito dele de receber a Tiger?]
+O Carlinhos, meu mecânico, quase enlouquecia quando eu aparecia com ela na oficina. Principalmente com os problemas elétricos. Ele olhava para ela, balançava a cabeça e dizia, dando risada, que a força da arrancada dela era igual ao esforço para colocá-la de volta na pista.
 
 E lá ela ficava. Por dias. Às vezes, semanas inteiras.
 

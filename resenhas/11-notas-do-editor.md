@@ -19,7 +19,7 @@
 2. **Pensou em vender a Tiger** ou em parar de ir de moto? Se sim, como foi essa conversa (consigo, com a esposa)?
 3. **O guincho:** levou a moto para Limeira? Você voltou na cabine pela Bandeirantes? Teve conversa com o motorista?
 4. **O defeito:** você lembra qual era?
-5. **O Carlinhos:** alguma frase ou jeito dele que ficou marcado?
+5. ~~**O Carlinhos**~~ respondida em 28/12: "a força da arrancada dela era igual ao esforço pra colocar ela de volta à pista", dando risada.
 6. ~~**O momento no Graal**~~ respondida em 28/12: sozinho, o time começava às 9h; se falhasse, voltava a mudança e avisava o coordenador.
 7. **De volta ao ônibus:** como se sentia nesses dias? Olhava as motos pela janela de novo?
 8. **A meditação:** o que você fazia, na prática, para não levar a frustração para a viagem seguinte?
