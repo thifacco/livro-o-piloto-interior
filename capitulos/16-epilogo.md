@@ -64,8 +64,8 @@ E planeje mentalmente a sua volta para casa em segurança.
     <figcaption>Com a Tiger num posto da Bandeirantes.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/epilogo/07-v-strom.jpg" alt="Tiago pilotando a V-Strom na Serra de São Pedro, em 2026" loading="lazy">
-    <figcaption>Em 2026, num domingo qualquer rodando pela Serra de São Pedro.</figcaption>
+    <img src="../assets/img/epilogo/07-v-strom.jpg" alt="Tiago pilotando a Suzuki V-Strom 650 XT na Serra de São Pedro, em 2026" loading="lazy">
+    <figcaption>Em 2026, com a Suzuki V-Strom 650 XT, num domingo qualquer rodando pela Serra de São Pedro.</figcaption>
   </figure>
   <figure>
     <img src="../assets/img/epilogo/08-v-strom.jpg" alt="Tiago com a V-Strom ao pôr do sol no alto da serra" loading="lazy">
