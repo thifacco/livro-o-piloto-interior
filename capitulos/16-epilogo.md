@@ -79,7 +79,7 @@ Tenho ciência de que este livro não é para todo mundo. Os conceitos que relat
 
 Se você leu até aqui e aprendeu algo, considere-se uma pessoa que também despertou para o conhecimento.
 
-Ficaria muito feliz em receber um feedback seu. [Tiago: como o leitor fala com você? E-mail, Instagram, outro canal?]
+Ficaria muito feliz em receber um feedback seu, pelo Instagram **@opilotointerior** ou pelo e-mail **thifacco@gmail.com**.
 
 Acredito que aqueles que leem vivem mil vidas a mais que uma. Obrigado por ter vivido esta comigo.
 
