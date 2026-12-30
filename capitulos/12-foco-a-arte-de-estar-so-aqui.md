@@ -1,4 +1,4 @@
-# Capítulo 11: Foco, a arte de estar só aqui
+# Capítulo 12: Foco, a arte de estar só aqui
 
 Ninguém via. Só eu.
 

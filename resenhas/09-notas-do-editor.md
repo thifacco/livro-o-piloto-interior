@@ -9,7 +9,7 @@
 - **Abertura:** "Houve dias que não foram fáceis" (frase da introdução do Tiago) e uma ponte curta assumindo que, depois de fazer as pazes com a estrada, nem tudo foi meditação.
 - **"17 de março de 2026":** o diário virou cena, na ordem dele: pensamentos, fones e música, a dança em alta velocidade, a sequência 134-140-150-168, a voz "sou pai", o prazer. Mantive a confissão do prazer: é o que dá força ao capítulo.
 - **"A sorte":** a lista do diário quase intacta. A repetição é dele e funciona.
-- **"O pensamento chega antes da mão":** acréscimo meu. Liga com o Cap. 4 (fone e "o ouvido é o primeiro retrovisor"), Cap. 10 (ritual dos 3 minutos), Cap. 12 (atravessar o caos x produzir o caos) e Cap. 5 (o irmão que erra: naquele dia era ele).
+- **"O pensamento chega antes da mão":** acréscimo meu. Liga com o Cap. 4 (fone e "o ouvido é o primeiro retrovisor"), Cap. 10 (ritual dos 3 minutos), Cap. 11 (atravessar o caos x produzir o caos) e Cap. 5 (o irmão que erra: naquele dia era ele).
 - **"Duas vozes dentro do capacete":** acréscimo meu. A voz "sou pai" como o Piloto Interior; "eu não sou os meus pensamentos, sou quem os observa" (é o tema do capítulo na estrutura). Ligação com o Cap. 3: lá o medo vinha de fora, aqui o perigo veio de dentro.
 - **"Esquecer não é aprender":** o fim do diário. "Experiência reversa" virou "experiência ao contrário" (ver pergunta 6). "Não vibro nessa frequência" ecoa o Cap. 3.
 - **Para levar com você:** proposta minha.
