@@ -21,6 +21,6 @@
     - { numero: 13, titulo: "A máquina é do tamanho do piloto", arquivo: "capitulos/13-a-maquina-e-do-tamanho-do-piloto.md" }
 - parte: "IV · O Piloto Interior"
   capitulos:
-    - { numero: 14, titulo: "15.000 km depois" }
+    - { numero: 14, titulo: "15.000 km depois", arquivo: "capitulos/14-quinze-mil-km-depois.md" }
     - { numero: 15, titulo: "Levando a estrada para a vida" }
     - { numero: 16, titulo: "Epílogo: para você que vai sair de casa amanhã" }
