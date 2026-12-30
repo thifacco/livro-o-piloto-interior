@@ -16,7 +16,7 @@
   capitulos:
     - { numero: 9, titulo: "Meditar antes de girar a chave" }
     - { numero: 10, titulo: "Mentalize o caminho, pilote com a mente", arquivo: "capitulos/10-mentalize-o-caminho.md" }
-    - { numero: 11, titulo: "Foco: a arte de estar só aqui" }
+    - { numero: 11, titulo: "Foco: a arte de estar só aqui", arquivo: "capitulos/11-foco-a-arte-de-estar-so-aqui.md" }
     - { numero: 12, titulo: "Resiliência: os dias ruins", arquivo: "capitulos/12-resiliencia-os-dias-ruins.md" }
     - { numero: 13, titulo: "A máquina é do tamanho do piloto", arquivo: "capitulos/13-a-maquina-e-do-tamanho-do-piloto.md" }
 - parte: "IV · O Piloto Interior"
