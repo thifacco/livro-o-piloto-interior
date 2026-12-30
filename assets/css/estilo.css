@@ -112,3 +112,10 @@ blockquote p:last-child { margin-bottom: 0; }
 .navegacao a { text-decoration: none; max-width: 48%; }
 .navegacao span { display: block; font-size: .8rem; color: var(--suave); text-transform: uppercase; letter-spacing: .08em; }
 .navegacao .prox { text-align: right; margin-left: auto; }
+
+/* Galeria de fotos */
+.galeria { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin: 1.5rem 0 2rem; }
+.galeria figure { margin: 0; }
+.galeria img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 4px; display: block; }
+.galeria figcaption { font-family: "Inter", system-ui, sans-serif; font-size: .85rem; line-height: 1.5; color: var(--suave); margin-top: .4rem; }
+@media (max-width: 30rem) { .galeria { grid-template-columns: 1fr; } }

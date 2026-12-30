@@ -1,0 +1,84 @@
+# Capítulo 16: Epílogo: para você que vai sair de casa amanhã
+
+> *Rascunho do editor, 30/12/2026. Lacunas entre colchetes.*
+
+Há um tempo, antes mesmo da XTZ, eu escrevi um sonho. Nele, eu chegava em casa pilotando a minha moto e era recebido com amor pela minha esposa e pela minha filha.
+
+[Tiago: se você ainda tiver esse texto, ou lembrar quando e onde o escreveu, cole aqui. Ele pode entrar inteiro, do jeito que está.]
+
+Naquela época, eu nem tinha moto. Hoje, esse sonho acontece toda vez que eu volto para casa.
+
+Este livro inteiro cabe nessa cena. Não é sobre sair. É sobre voltar.
+
+## Uma carta para a véspera
+
+Na véspera do meu primeiro dia de Tiger na Bandeirantes, em setembro de 2025, eu estava com medo. Se pudesse voltar àquela noite e falar com aquele homem, eu diria a ele:
+
+*O medo é necessário. É ele que desperta a coragem de seguir em frente. E o tempo vai fazer você descobrir algo poderoso que já existe dentro de você.*
+
+Eu chamei esse algo de Piloto Interior. Você pode dar a ele o nome que quiser. Mas ele já está aí.
+
+## O medo dos outros
+
+Volta e meia alguém vem conversar comigo sobre moto. Quase nunca para pedir conselho ou dica de pilotagem. A conversa é sempre sobre o medo, e sobre as crenças limitantes do motociclismo, contadas por outras pessoas. Principalmente por quem não pilota.
+
+Se é o seu caso, lembre do que eu contei lá atrás, quando falei das portas do medo: o medo de quem nunca subiu numa moto é um medo emprestado. Você não precisa aceitar esse empréstimo. O seu medo, o de verdade, merece ser olhado de frente, como eu olhei o meu pela janela do ônibus.
+
+## Amanhã cedo
+
+Amanhã, antes de girar a chave, faça só isto.
+
+Enxergue o trajeto com os olhos da mente.
+
+Seja prudente.
+
+Respeite as pessoas no trânsito.
+
+E planeje mentalmente a sua volta para casa em segurança.
+
+## Quatro máquinas, um piloto
+
+<div class="galeria">
+  <figure>
+    <img src="../assets/img/epilogo/01-honda.jpg" alt="Tiago com a Honda" loading="lazy">
+    <figcaption>[Legenda: Honda]</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/epilogo/02-xtz.jpg" alt="Tiago com a XTZ 150 Crosser" loading="lazy">
+    <figcaption>[Legenda: XTZ 150 Crosser]</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/epilogo/03-tiger.jpg" alt="Tiago com a Tiger" loading="lazy">
+    <figcaption>[Legenda: Tiger]</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/epilogo/04-tiger.jpg" alt="Tiago com a Tiger" loading="lazy">
+    <figcaption>[Legenda: Tiger]</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/epilogo/05-tiger.jpg" alt="Tiago com a Tiger" loading="lazy">
+    <figcaption>[Legenda: Tiger]</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/epilogo/06-tiger.jpg" alt="Tiago com a Tiger" loading="lazy">
+    <figcaption>[Legenda: Tiger]</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/epilogo/07-v-strom.jpg" alt="Tiago com a V-Strom" loading="lazy">
+    <figcaption>[Legenda: V-Strom]</figcaption>
+  </figure>
+  <figure>
+    <img src="../assets/img/epilogo/08-v-strom.jpg" alt="Tiago com a V-Strom" loading="lazy">
+    <figcaption>[Legenda: V-Strom]</figcaption>
+  </figure>
+</div>
+
+## Se você leu até aqui
+
+Tenho ciência de que este livro não é para todo mundo. Os conceitos que relatei das minhas experiências são percebidos por quem já despertou para o consciente interno.
+
+Se você leu até aqui e aprendeu algo, considere-se uma pessoa que também despertou para o conhecimento.
+
+Ficaria muito feliz em receber um feedback seu. [Tiago: como o leitor fala com você? E-mail, Instagram, outro canal?]
+
+Acredito que aqueles que leem vivem mil vidas a mais que uma. Obrigado por ter vivido esta comigo.
