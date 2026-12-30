@@ -1,7 +1,7 @@
 # Notas do editor: Resenha 04 (A máquina é do tamanho do piloto)
 
 ## Onde entra
-Virou o **Capítulo 13** e absorve o antigo "Pilotagem segura como filosofia", que tratava exatamente disso.
+Virou o **Capítulo 11** (era o 13 até 30/12/2026) e absorve o antigo "Pilotagem segura como filosofia", que tratava exatamente disso.
 
 ## O que fiz
 - **"Do cavalo à máquina"** foi expandida, como você pediu: milênios de cavaleiros, a linguagem que ficou (cavalos de potência, *montar*, passar a perna como numa sela), a *Reitwagen* de Daimler (1885, "veículo de montar"), o inconsciente coletivo, e o fecho "Um bom cavaleiro nunca confundiu força com descontrole. O homem-máquina também não deveria."

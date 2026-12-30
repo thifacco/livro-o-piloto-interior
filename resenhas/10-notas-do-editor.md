@@ -3,7 +3,7 @@
 > Resenha 10 recebida em 23/12/2026: o surfe, a lua de mel no Havaí (2014), Pipeline, o gelo na barriga com a contratação em SP e o "eu pilotei na Marginal Pinheiros em horário de pico". Texto original em resenhas/10-pipeline.md. Rascunho 0.1 em capitulos/08-a-marginal-no-horario-de-pico.md.
 
 ## Onde entra
-**Capítulo 8**, fecho da Parte II (O observador). O caos de fora como professor. Cuidado para não repetir: Sinfonia de Beethoven (cap. 2), vibração do corredor e CB 300 (cap. 5), atravessar x produzir o caos (cap. 13), o caos que o próprio piloto produz (cap. 7).
+**Capítulo 8**, fecho da Parte II (O observador). O caos de fora como professor. Cuidado para não repetir: Sinfonia de Beethoven (cap. 2), vibração do corredor e CB 300 (cap. 5), atravessar x produzir o caos (cap. 11), o caos que o próprio piloto produz (cap. 7).
 
 ## Como montei
 - **Abertura:** "Antes da moto, eu surfava", lua de mel, Pipeline. Acréscimo meu: a descrição da onda (bancada de coral rasa, tubos) e "o mar não sabe o seu nome" (ecoa "Na estrada, ninguém tem nome" do cap. 5).

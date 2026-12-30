@@ -1,9 +1,9 @@
-# Notas do editor: Capítulo 11 (Foco: a arte de estar só aqui)
+# Notas do editor: Capítulo 12 (Foco: a arte de estar só aqui)
 
-> Resenha 13 recebida em 30/12/2026: a aula de ioga sobre respiração no evento de fechamento de trimestre (400+ pessoas), o superintendente do crédito imobiliário que deu *10% mais feliz* (Dan Harris) e contou que medita 20 min por dia, a lição do livro (voltar sem julgamento nem autopunição), a falta de ar no capacete ao tentar chegar mais rápido que o tempo, e o sorriso dentro do capacete. Texto original em resenhas/13-respirar-e-voltar.md. Capítulo em capitulos/11-foco-a-arte-de-estar-so-aqui.md.
+> Resenha 13 recebida em 30/12/2026: a aula de ioga sobre respiração no evento de fechamento de trimestre (400+ pessoas), o superintendente do crédito imobiliário que deu *10% mais feliz* (Dan Harris) e contou que medita 20 min por dia, a lição do livro (voltar sem julgamento nem autopunição), a falta de ar no capacete ao tentar chegar mais rápido que o tempo, e o sorriso dentro do capacete. Texto original em resenhas/13-respirar-e-voltar.md. Capítulo em capitulos/12-foco-a-arte-de-estar-so-aqui.md.
 
 ## Onde entra
-**Capítulo 11**, Parte III. Diferente dos caps. 4 (poder do agora, transe da rodovia), 7 (cabeça cheia, 168 km/h) e 8 (o caos não deixa a cabeça ir embora): aqui o foco é **voltar**, sem se punir.
+**Capítulo 12** (era o 11 até 30/12/2026), Parte III. Diferente dos caps. 4 (poder do agora, transe da rodovia), 7 (cabeça cheia, 168 km/h) e 8 (o caos não deixa a cabeça ir embora): aqui o foco é **voltar**, sem se punir.
 
 ## Como montei
 - **Abertura:** cena construída por mim a partir da sua frase sobre a ansiedade de chegar mais rápido que o tempo ("Era uma terça-feira qualquer na Bandeirantes", "a cabeça já tinha chegado ao banco antes de mim", a voz "de novo?"). Não é um dia específico: se você lembrar de um, troco.
