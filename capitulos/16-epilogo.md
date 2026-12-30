@@ -22,7 +22,7 @@ Eu chamei esse algo de O Piloto Interior.
 
 Volta e meia alguém vem conversar comigo sobre moto. Quase nunca para pedir conselho ou dica de pilotagem. A conversa é sempre sobre o medo, e sobre as crenças limitantes do motociclismo, contadas por outras pessoas. Principalmente por quem não pilota.
 
-Se é o seu caso, lembre do que eu contei lá atrás, quando falei das portas do medo: o medo de quem nunca subiu numa moto é um medo emprestado. Você não precisa aceitar esse empréstimo. O seu medo, o de verdade, merece ser olhado de frente, como eu olhei o meu pela janela do ônibus. Tenho certeza de que encontrará a resposta dentro de você.
+Isso não me influencia mais, e nem você. Lembre do que eu contei lá atrás, quando falei das portas do medo: o medo de quem nunca subiu numa moto é um medo emprestado. Você não precisa aceitar esse empréstimo. O seu medo, o de verdade, merece ser olhado de frente, como eu olhei o meu pela janela do ônibus. Tenho certeza de que encontrará a resposta dentro de você.
 
 ## Amanhã cedo
 
