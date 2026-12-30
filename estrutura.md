@@ -34,7 +34,7 @@ Um ano, 15.000 km entre a Rodovia dos Bandeirantes e a Marginal Pinheiros, sempr
 ### Parte IV · O Piloto Interior (a transformação)
 14. **15.000 km depois.** ✅ *pronto em capitulos/14-quinze-mil-km-depois.md (Resenha 12, revisado em 30/12/2026)*. Quem chegou ao fim do ano não é quem começou: o novo emprego 100% remoto, a Pantera, a meditação que virou hábito, a nova rota pela Serra do Itaqueri (Rancho da Tirolesa, Morro do Fogão), o livro escrito primeiro na cabeça durante as viagens e *Roadshow*, do Neil Peart.
 15. **Levando a estrada para a vida.** Como a mente forte vale fora da moto.
-16. **Epílogo: para você que vai sair de casa amanhã.** Um convite ao leitor.
+16. **Epílogo: para você que vai sair de casa amanhã.** ✅ *pronto em capitulos/16-epilogo.md (Resenha 16, revisado em 30/12/2026)*. Um convite ao leitor: o sonho de chegar em casa e ser recebido pela esposa e pela filha, a carta para a véspera do primeiro dia, o medo emprestado de quem não pilota, os quatro passos para amanhã cedo, a galeria "Quatro máquinas, um piloto" (Twister, XTZ, Tiger, V-Strom) e o fecho "mil vidas", com a assinatura do autor.
 
 **Apêndice (opcional):** o ritual de meditação pré-pilotagem passo a passo; checklist do piloto interior.
 
