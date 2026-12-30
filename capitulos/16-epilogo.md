@@ -64,8 +64,8 @@ E planeje mentalmente a sua volta para casa em segurança.
     <figcaption>Com a Tiger num posto da Bandeirantes.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/epilogo/07-v-strom.jpg" alt="Tiago com a V-Strom" loading="lazy">
-    <figcaption>[Legenda: V-Strom]</figcaption>
+    <img src="../assets/img/epilogo/07-v-strom.jpg" alt="Tiago pilotando a V-Strom na Serra de São Pedro, em 2026" loading="lazy">
+    <figcaption>Em 2026, num domingo qualquer rodando pela Serra de São Pedro.</figcaption>
   </figure>
   <figure>
     <img src="../assets/img/epilogo/08-v-strom.jpg" alt="Tiago com a V-Strom" loading="lazy">
