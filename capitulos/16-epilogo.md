@@ -52,8 +52,8 @@ E planeje mentalmente a sua volta para casa em segurança.
     <figcaption>Em 2025, com a Triumph Tiger Sport 1050.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/epilogo/04-tiger.jpg" alt="Tiago com a Tiger" loading="lazy">
-    <figcaption>[Legenda: Tiger]</figcaption>
+    <img src="../assets/img/epilogo/04-tiger.jpg" alt="A Tiger parada no Graal da Bandeirantes, à noite" loading="lazy">
+    <figcaption>A Tiger parada no Graal da Bandeirantes, nas noites voltando de SP para casa.</figcaption>
   </figure>
   <figure>
     <img src="../assets/img/epilogo/05-tiger.jpg" alt="Tiago com a Tiger" loading="lazy">
