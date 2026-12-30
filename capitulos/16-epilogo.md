@@ -44,8 +44,8 @@ E planeje mentalmente a sua volta para casa em segurança.
     <figcaption>Em 2004, aos 22 anos, com a minha segunda Honda CB 250 Twister.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/epilogo/02-xtz.jpg" alt="Tiago com a Yamaha XTZ Crosser Z 150, em 2023" loading="lazy">
-    <figcaption>Em 2023, aos 40, voltando a pilotar com a Yamaha XTZ Crosser Z 150 após 18 anos.</figcaption>
+    <img src="../assets/img/epilogo/02-xtz.jpg" alt="Tiago com a Yamaha XTZ Crosser 150, em 2023" loading="lazy">
+    <figcaption>Em 2023, aos 40, voltando a pilotar com a Yamaha XTZ Crosser 150 após 18 anos.</figcaption>
   </figure>
   <figure>
     <img src="../assets/img/epilogo/03-tiger.jpg" alt="Tiago com a Triumph Tiger Sport 1050, em 2025" loading="lazy">
