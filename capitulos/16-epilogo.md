@@ -60,8 +60,8 @@ E planeje mentalmente a sua volta para casa em segurança.
     <figcaption>No estacionamento da empresa.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/epilogo/06-tiger.jpg" alt="Tiago com a Tiger" loading="lazy">
-    <figcaption>[Legenda: Tiger]</figcaption>
+    <img src="../assets/img/epilogo/06-tiger.jpg" alt="Tiago com a Tiger num posto da Bandeirantes, à noite" loading="lazy">
+    <figcaption>Com a Tiger num posto da Bandeirantes.</figcaption>
   </figure>
   <figure>
     <img src="../assets/img/epilogo/07-v-strom.jpg" alt="Tiago com a V-Strom" loading="lazy">
