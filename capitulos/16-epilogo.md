@@ -48,8 +48,8 @@ E planeje mentalmente a sua volta para casa em segurança.
     <figcaption>Em 2023, com a Yamaha XTZ Crosser Z 150.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/epilogo/03-tiger.jpg" alt="Tiago com a Tiger" loading="lazy">
-    <figcaption>[Legenda: Tiger]</figcaption>
+    <img src="../assets/img/epilogo/03-tiger.jpg" alt="Tiago com a Triumph Tiger Sport 1050, em 2025" loading="lazy">
+    <figcaption>Em 2025, com a Triumph Tiger Sport 1050.</figcaption>
   </figure>
   <figure>
     <img src="../assets/img/epilogo/04-tiger.jpg" alt="Tiago com a Tiger" loading="lazy">
