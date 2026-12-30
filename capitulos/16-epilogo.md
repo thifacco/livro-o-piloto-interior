@@ -41,7 +41,7 @@ E planeje mentalmente a sua volta para casa em segurança.
 <div class="galeria">
   <figure>
     <img src="../assets/img/epilogo/01-honda.jpg" alt="Tiago com a Honda CB 250 Twister, em 2004" loading="lazy">
-    <figcaption>Em 2004, aos 22, com a minha segunda Honda CB 250 Twister.</figcaption>
+    <figcaption>Em 2004, aos 22 anos, com a minha segunda Honda CB 250 Twister.</figcaption>
   </figure>
   <figure>
     <img src="../assets/img/epilogo/02-xtz.jpg" alt="Tiago com a Yamaha XTZ Crosser Z 150, em 2023" loading="lazy">
