@@ -1,4 +1,4 @@
-# Capítulo 12: Resiliência: os dias ruins
+# Capítulo 13: Resiliência: os dias ruins
 
 Nem tudo são flores.
 

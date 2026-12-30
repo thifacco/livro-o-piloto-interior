@@ -1,9 +1,9 @@
-# Notas do editor: Capítulo 12 (Resiliência: os dias ruins)
+# Notas do editor: Capítulo 13 (Resiliência: os dias ruins)
 
-> Resenha 11 recebida em 28/12/2026: as entregas de terça a quinta (5h, 7h, 9h), o Graal 56 em Itupeva como escritório no meio do caminho, a Tiger na oficina do Carlinhos, a volta ao ônibus, o dia do guincho e a conta de R$ 1.200. Texto original em resenhas/11-o-graal-56.md. Rascunho 0.1 em capitulos/12-resiliencia-os-dias-ruins.md.
+> Resenha 11 recebida em 28/12/2026: as entregas de terça a quinta (5h, 7h, 9h), o Graal 56 em Itupeva como escritório no meio do caminho, a Tiger na oficina do Carlinhos, a volta ao ônibus, o dia do guincho e a conta de R$ 1.200. Texto original em resenhas/11-o-graal-56.md. Rascunho 0.1 em capitulos/13-resiliencia-os-dias-ruins.md.
 
 ## Onde entra
-**Capítulo 12**, Parte III (A prática). O mapa original pedia "chuva, cansaço, quase-acidentes, e voltar no dia seguinte". A resenha trouxe outro tipo de dia ruim, que funciona melhor: os que vêm de fora (trabalho, máquina, dinheiro). Diferença marcada em relação ao cap. 7, que é o dia ruim que vem de dentro.
+**Capítulo 13** (era o 12 até 30/12/2026), Parte III (A prática). O mapa original pedia "chuva, cansaço, quase-acidentes, e voltar no dia seguinte". A resenha trouxe outro tipo de dia ruim, que funciona melhor: os que vêm de fora (trabalho, máquina, dinheiro). Diferença marcada em relação ao cap. 7, que é o dia ruim que vem de dentro.
 
 ## Como montei
 - **Abertura:** "Nem tudo são flores", e a ideia de que os dias ruins começavam às 5h, antes da garagem.

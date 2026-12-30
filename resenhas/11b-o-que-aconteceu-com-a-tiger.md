@@ -1,6 +1,6 @@
 # Resenha 11 (parte 2): O que aconteceu com a Tiger
 
-> Texto original do Tiago, recebido em 28/12/2026 para o Capítulo 12. Mantido intacto.
+> Texto original do Tiago, recebido em 28/12/2026 para o Capítulo 13. Mantido intacto.
 
 Perdi a esperança de continuar com a Tiger no dia que ela voltou da oficina, pela última vez, logo após o dia que ela parou no meio do trânsito da Marginal Pinheiros, que conto no capítulo (coloque o número aqui). Ao todo, gastei mais de oito mil reais com manutenção dela em um ano. 
 

@@ -3,7 +3,7 @@
 > Resenha 12 recebida em 28/12/2026: como o livro nasceu (contado primeiro na imaginação, durante as viagens), *Roadshow* do Neil Peart como inspiração, o tédio e a memória de longo prazo; a troca da Tiger pela V-Strom, o novo emprego 100% remoto numa operadora de saúde, idas a SP a cada três meses de moto, a Serra de São Pedro, o café no pé da serra e o pôr do sol. Texto original em resenhas/12-quinze-mil-km-depois.md. Capítulo em capitulos/14-quinze-mil-km-depois.md.
 
 ## Onde entra
-**Capítulo 14**, abre a Parte IV. Continua do fim do cap. 12 ("procurar um novo emprego").
+**Capítulo 14**, abre a Parte IV. Continua do fim do cap. 13 ("procurar um novo emprego").
 
 ## Como montei
 - **Abertura:** a cena do café no pé da serra e do pôr do sol, para mostrar quem ele é hoje antes de explicar. Acréscimos meus: "o motor que esfria" e o contraste com o ônibus das 5h40.

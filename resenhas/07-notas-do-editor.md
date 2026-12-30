@@ -11,7 +11,7 @@
 - **"Filho de Deus não ataca filho de Deus":** o primeiro dia no corredor (Resenha 02). Acrescentei a leitura de que a frase é também uma decisão de pilotagem (dar passagem, não disputar faixa).
 - **"Ver o irmão não é ser ingênuo":** responde à objeção óbvia do leitor (e os ladrões?). A resposta está como proposta minha, entre colchetes, porque tem que ser sua.
 - **"O código do corredor":** gestos comuns entre motociclistas (farol pedindo passagem, pé levantado para agradecer, cumprimento com a mão esquerda na rodovia). São práticas conhecidas, mas não sei se você as faz. Liguei com a Sinfonia de Beethoven do Cap. 2.
-- **"O irmão que erra":** retoma o "FICA LONGE", o irmão de Sumaré, os kamikazes do Cap. 13 e a frase do Cap. 13 "um irmão que erra continua irmão".
+- **"O irmão que erra":** retoma o "FICA LONGE", o irmão de Sumaré, os kamikazes do Cap. 12 e a frase do Cap. 12 "um irmão que erra continua irmão".
 - **"Somente pessoas boas chegam perto de mim":** a oração da partida (Resenha 02) relida depois de um ano de estrada. A frase "eu não controlo quem está na estrada, mas controlo quem eles encontram quando chegam perto de mim" é minha; veja se soa como você.
 
 ## Perguntas para o Tiago (viram a Resenha 07)

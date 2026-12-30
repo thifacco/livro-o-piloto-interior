@@ -1,4 +1,4 @@
-# O Piloto Interior: esboço de estrutura (versão 1.2)
+# O Piloto Interior: esboço de estrutura (versão 1.3)
 
 > Esboço inicial montado a partir da apresentação do Tiago. Serve de mapa para encaixar as resenhas que ele já tem; nomes e ordem vão mudar quando o material chegar.
 
@@ -28,8 +28,8 @@ Um ano, 15.000 km entre a Rodovia dos Bandeirantes e a Marginal Pinheiros, sempr
 9. **Meditar antes de girar a chave.** Como começou o ritual e o que mudou. A oração da partida (Resenha 02) é a semente.
 10. **Mentalize o caminho, pilote com a mente.** ✅ *pronto em capitulos/10-mentalize-o-caminho.md (Resenha 03, revisado em 30/11/2026)*. Taniguchi, James Hunt (Rush) e Senna; a noite anterior; os 3 minutos de olhos fechados percorrendo todo o trajeto até a Praça Masaharu Taniguchi.
 11. **Foco: a arte de estar só aqui.** ✅ *pronto em capitulos/11-foco-a-arte-de-estar-so-aqui.md (Resenha 13, revisado em 30/12/2026)*. A aula de ioga sobre respiração (4-2-6) no evento de fechamento de trimestre, o superintendente e *10% mais feliz* (Dan Harris), voltar sem julgamento nem autopunição e o sorriso que ninguém vê.
-12. **Resiliência: os dias ruins.** ✅ *pronto em capitulos/12-resiliencia-os-dias-ruins.md (Resenha 11, revisado em 28/12/2026)*. Os dias ruins que vêm de fora: as entregas das 5h, 7h e 9h, o Graal 56 como escritório no meio do caminho, a Tiger na oficina do Carlinhos, o guincho e a conta de R$ 1.200, o homem máquina; a troca da Fera de Luz pela V-Strom 650 XT (Pantera) e o terceiro dia presencial que leva à busca de um novo emprego.
-13. **A máquina é do tamanho do piloto.** ✅ *pronto em capitulos/13-a-maquina-e-do-tamanho-do-piloto.md (Resenha 04, revisado em 30/11/2026)*. Absorve "Pilotagem segura como filosofia". Do cavalo à máquina, atravessar o caos vs produzir o caos, três conversas no posto, o broche 100%.
+12. **A máquina é do tamanho do piloto.** ✅ *pronto em capitulos/12-a-maquina-e-do-tamanho-do-piloto.md (Resenha 04, revisado em 30/11/2026)*. Absorve "Pilotagem segura como filosofia". Do cavalo à máquina, atravessar o caos vs produzir o caos, três conversas no posto, o broche 100%.
+13. **Resiliência: os dias ruins.** ✅ *pronto em capitulos/13-resiliencia-os-dias-ruins.md (Resenha 11, revisado em 28/12/2026)*. Os dias ruins que vêm de fora: as entregas das 5h, 7h e 9h, o Graal 56 como escritório no meio do caminho, a Tiger na oficina do Carlinhos, o guincho e a conta de R$ 1.200, o homem máquina; a troca da Fera de Luz pela V-Strom 650 XT (Pantera) e o terceiro dia presencial que leva à busca de um novo emprego.
 
 ### Parte IV · O Piloto Interior (a transformação)
 14. **15.000 km depois.** ✅ *pronto em capitulos/14-quinze-mil-km-depois.md (Resenha 12, revisado em 30/12/2026)*. Quem chegou ao fim do ano não é quem começou: o novo emprego 100% remoto, a Pantera, a meditação que virou hábito, a nova rota pela Serra do Itaqueri (Rancho da Tirolesa, Morro do Fogão), o livro escrito primeiro na cabeça durante as viagens e *Roadshow*, do Neil Peart.

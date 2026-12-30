@@ -59,7 +59,7 @@
 ## Partes 3 e 4 (22/12)
 - Parte 3 virou a seção "Não é luxo, é segurança" (vestuário). Troca a confirmar: "aderência do piloto ao vento" virou "aerodinâmica do piloto".
 - Parte 4 virou "A elegância de quem pilota" (comportamento dos pilotos experientes; XTZ pilotada como big trail). O fecho "questão de tempo para eu me tornar um deles" ecoa a frase dos sobrinhos da oficina, em "O jovem aprendiz".
-- **Atenção ao Cap. 13** ("A máquina é do tamanho do piloto"), que também diz que o comportamento importa mais que a cilindrada. Na leitura final, conferir se não há frases repetidas.
+- **Atenção ao Cap. 12** ("A máquina é do tamanho do piloto"), que também diz que o comportamento importa mais que a cilindrada. Na leitura final, conferir se não há frases repetidas.
 
 ## Publicação (22/12/2026)
 - Leitura final aprovada pelo Tiago ("Tudo pronto"). Aviso de rascunho removido; "Para levar com você" aprovado. Publicado na main e no site.

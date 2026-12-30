@@ -35,9 +35,11 @@ Durante um ano, rodei 15.000 km de moto entre Limeira e São Paulo, sempre no ho
 | II · O observador | [7. O que a estrada me mostrou sobre mim](capitulos/07-o-que-a-estrada-me-mostrou-sobre-mim.md) |
 | II · O observador | [8. A Marginal no horário de pico](capitulos/08-a-marginal-no-horario-de-pico.md) |
 | III · A prática | [10. Mentalize o caminho, pilote com a mente](capitulos/10-mentalize-o-caminho.md) |
-| III · A prática | [12. Resiliência: os dias ruins](capitulos/12-resiliencia-os-dias-ruins.md) |
-| III · A prática | [13. A máquina é do tamanho do piloto](capitulos/13-a-maquina-e-do-tamanho-do-piloto.md) |
+| III · A prática | [11. Foco: a arte de estar só aqui](capitulos/11-foco-a-arte-de-estar-so-aqui.md) |
+| III · A prática | [12. A máquina é do tamanho do piloto](capitulos/12-a-maquina-e-do-tamanho-do-piloto.md) |
+| III · A prática | [13. Resiliência: os dias ruins](capitulos/13-resiliencia-os-dias-ruins.md) |
 | IV · O Piloto Interior | [14. 15.000 km depois](capitulos/14-quinze-mil-km-depois.md) |
+| IV · O Piloto Interior | [16. Epílogo: para você que vai sair de casa amanhã](capitulos/16-epilogo.md) |
 
 Os capítulos não estão sendo escritos em ordem. O mapa completo do livro, com as quatro partes e os capítulos que ainda virão, está em **[estrutura.md](estrutura.md)**.
 
