@@ -56,8 +56,8 @@ E planeje mentalmente a sua volta para casa em segurança.
     <figcaption>A Tiger parada no Graal da Bandeirantes, nas noites voltando de SP para casa.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/epilogo/05-tiger.jpg" alt="Tiago com a Tiger" loading="lazy">
-    <figcaption>[Legenda: Tiger]</figcaption>
+    <img src="../assets/img/epilogo/05-tiger.jpg" alt="Tiago com a Tiger no estacionamento da empresa" loading="lazy">
+    <figcaption>No estacionamento da empresa.</figcaption>
   </figure>
   <figure>
     <img src="../assets/img/epilogo/06-tiger.jpg" alt="Tiago com a Tiger" loading="lazy">
