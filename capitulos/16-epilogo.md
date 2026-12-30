@@ -68,8 +68,8 @@ E planeje mentalmente a sua volta para casa em segurança.
     <figcaption>Em 2026, num domingo qualquer rodando pela Serra de São Pedro.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/epilogo/08-v-strom.jpg" alt="Tiago com a V-Strom" loading="lazy">
-    <figcaption>[Legenda: V-Strom]</figcaption>
+    <img src="../assets/img/epilogo/08-v-strom.jpg" alt="Tiago com a V-Strom ao pôr do sol no alto da serra" loading="lazy">
+    <figcaption>Com a V-Strom (Pantera) vendo o pôr do sol no alto da serra.</figcaption>
   </figure>
 </div>
 
