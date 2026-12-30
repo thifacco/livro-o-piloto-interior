@@ -16,7 +16,7 @@ Na véspera do meu primeiro dia de Tiger na Bandeirantes, em setembro de 2025, e
 
 *O medo é necessário. É ele que desperta a coragem de seguir em frente. E o tempo vai fazer você descobrir algo poderoso que já existe dentro de você.*
 
-Eu chamei esse algo de Piloto Interior. Você pode dar a ele o nome que quiser. Mas ele já está aí.
+Eu chamei esse algo de Piloto Interior.
 
 ## O medo dos outros
 
