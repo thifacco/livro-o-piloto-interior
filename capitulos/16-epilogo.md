@@ -1,10 +1,6 @@
 # Capítulo 16: Epílogo: para você que vai sair de casa amanhã
 
-> *Rascunho do editor, 30/12/2026. Lacunas entre colchetes.*
-
 Há um tempo, antes mesmo da XTZ, eu escrevi um sonho. Nele, eu chegava em casa pilotando a minha moto e era recebido com amor pela minha esposa e pela minha filha.
-
-[Tiago: se você ainda tiver esse texto, ou lembrar quando e onde o escreveu, cole aqui. Ele pode entrar inteiro, do jeito que está.]
 
 Naquela época, eu nem tinha moto. Hoje, esse sonho acontece toda vez que eu volto para casa.
 

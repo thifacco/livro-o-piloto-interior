@@ -23,4 +23,4 @@
   capitulos:
     - { numero: 14, titulo: "15.000 km depois", arquivo: "capitulos/14-quinze-mil-km-depois.md" }
     - { numero: 15, titulo: "Levando a estrada para a vida" }
-    - { numero: 16, titulo: "Epílogo: para você que vai sair de casa amanhã" }
+    - { numero: 16, titulo: "Epílogo: para você que vai sair de casa amanhã", arquivo: "capitulos/16-epilogo.md" }
