@@ -44,8 +44,8 @@ E planeje mentalmente a sua volta para casa em segurança.
     <figcaption>Em 2004, com a minha segunda Honda CB 250 Twister.</figcaption>
   </figure>
   <figure>
-    <img src="../assets/img/epilogo/02-xtz.jpg" alt="Tiago com a XTZ 150 Crosser" loading="lazy">
-    <figcaption>[Legenda: XTZ 150 Crosser]</figcaption>
+    <img src="../assets/img/epilogo/02-xtz.jpg" alt="Tiago com a Yamaha XTZ Crosser Z 150, em 2023" loading="lazy">
+    <figcaption>Em 2023, com a Yamaha XTZ Crosser Z 150.</figcaption>
   </figure>
   <figure>
     <img src="../assets/img/epilogo/03-tiger.jpg" alt="Tiago com a Tiger" loading="lazy">
