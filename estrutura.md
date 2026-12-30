@@ -32,7 +32,7 @@ Um ano, 15.000 km entre a Rodovia dos Bandeirantes e a Marginal Pinheiros, sempr
 13. **A máquina é do tamanho do piloto.** ✅ *pronto em capitulos/13-a-maquina-e-do-tamanho-do-piloto.md (Resenha 04, revisado em 30/11/2026)*. Absorve "Pilotagem segura como filosofia". Do cavalo à máquina, atravessar o caos vs produzir o caos, três conversas no posto, o broche 100%.
 
 ### Parte IV · O Piloto Interior (a transformação)
-14. **15.000 km depois.** Quem chegou ao fim do ano não é quem começou.
+14. **15.000 km depois.** ✅ *pronto em capitulos/14-quinze-mil-km-depois.md (Resenha 12, revisado em 30/12/2026)*. Quem chegou ao fim do ano não é quem começou: o novo emprego 100% remoto, a Pantera, a meditação que virou hábito, a nova rota pela Serra do Itaqueri (Rancho da Tirolesa, Morro do Fogão), o livro escrito primeiro na cabeça durante as viagens e *Roadshow*, do Neil Peart.
 15. **Levando a estrada para a vida.** Como a mente forte vale fora da moto.
 16. **Epílogo: para você que vai sair de casa amanhã.** Um convite ao leitor.
 
@@ -44,7 +44,7 @@ Um ano, 15.000 km entre a Rodovia dos Bandeirantes e a Marginal Pinheiros, sempr
 - Fecha com uma **lição prática** curta, que o leitor pode levar.
 
 ## Próximos passos
-1. Receber as resenhas e ideias soltas do Tiago. *(Resenhas 01 a 04 recebidas entre 08 e 21/10/2026; Resenha 05 em 09/11/2026; Resenha 06 em 30/11/2026; Resenha 07 em 02/12/2026; Resenha 08 em 21-22/12/2026; Resenha 09 em 22/12/2026; Resenha 10 em 23/12/2026; Resenha 11 em 28/12/2026)*
+1. Receber as resenhas e ideias soltas do Tiago. *(Resenhas 01 a 04 recebidas entre 08 e 21/10/2026; Resenha 05 em 09/11/2026; Resenha 06 em 30/11/2026; Resenha 07 em 02/12/2026; Resenha 08 em 21-22/12/2026; Resenha 09 em 22/12/2026; Resenha 10 em 23/12/2026; Resenha 11 em 28/12/2026; Resenha 12 em 28/12/2026)*
 2. Encaixar cada resenha neste mapa (ou ajustar o mapa a elas).
 3. Escolher um capítulo-piloto e desenvolver juntos até virar história.
 4. Definir tom e voz (primeira pessoa, conversa com o leitor).
