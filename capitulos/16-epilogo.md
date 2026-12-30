@@ -82,3 +82,5 @@ Se você leu até aqui e aprendeu algo, considere-se uma pessoa que também desp
 Ficaria muito feliz em receber um feedback seu. [Tiago: como o leitor fala com você? E-mail, Instagram, outro canal?]
 
 Acredito que aqueles que leem vivem mil vidas a mais que uma. Obrigado por ter vivido esta comigo.
+
+Com amor, Tiago Luis Facco.
