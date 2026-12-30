@@ -40,8 +40,8 @@ E planeje mentalmente a sua volta para casa em segurança.
 
 <div class="galeria">
   <figure>
-    <img src="../assets/img/epilogo/01-honda.jpg" alt="Tiago com a Honda" loading="lazy">
-    <figcaption>[Legenda: Honda]</figcaption>
+    <img src="../assets/img/epilogo/01-honda.jpg" alt="Tiago com a Honda CB 250 Twister, em 2004" loading="lazy">
+    <figcaption>Em 2004, com a minha segunda Honda CB 250 Twister.</figcaption>
   </figure>
   <figure>
     <img src="../assets/img/epilogo/02-xtz.jpg" alt="Tiago com a XTZ 150 Crosser" loading="lazy">
